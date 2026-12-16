@@ -2,19 +2,20 @@
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {3.1}{\ignorespaces Costo de placas compatibles con cámaras, a octubre de 2026}}{43}{table.caption.103}%
-\contentsline {table}{\numberline {3.2}{\ignorespaces Señales de conexión entre el \emph {ESP32} y la cámara \emph {OV2640}}}{44}{table.caption.107}%
-\contentsline {table}{\numberline {3.3}{\ignorespaces Comparación de placas para el módulo central}}{47}{table.caption.113}%
-\contentsline {table}{\numberline {3.4}{\ignorespaces Conexiones de la tarjeta microSD}}{47}{table.caption.115}%
-\contentsline {table}{\numberline {3.5}{\ignorespaces Conexiones de la pantalla y del panel táctil}}{48}{table.caption.117}%
-\contentsline {table}{\numberline {3.6}{\ignorespaces Capas de una aplicación web}}{52}{table.caption.128}%
-\contentsline {table}{\numberline {3.7}{\ignorespaces Tiempos de las sesiones según el rol}}{61}{table.caption.141}%
-\contentsline {table}{\numberline {3.8}{\ignorespaces Tamaño del código compilado con \emph {React} y con \emph {Preact}}}{63}{table.caption.144}%
-\contentsline {table}{\numberline {3.9}{\ignorespaces Presupuesto de consumo de corriente con fuente de 5 voltios}}{74}{table.caption.164}%
-\contentsline {table}{\numberline {3.10}{\ignorespaces Presupuesto de consumo estimado}}{74}{table.caption.165}%
-\contentsline {table}{\numberline {3.11}{\ignorespaces Comparativa de alternativas de alimentación}}{75}{table.caption.167}%
-\contentsline {table}{\numberline {3.12}{\ignorespaces Parámetros de operación del módulo \emph {TP4056}}}{76}{table.caption.169}%
-\contentsline {table}{\numberline {3.13}{\ignorespaces Parámetros de operación del módulo \emph {MT3608}}}{76}{table.caption.170}%
-\contentsline {table}{\numberline {3.14}{\ignorespaces Consumo de corriente empírico con celda de litio}}{77}{table.caption.174}%
-\contentsline {table}{\numberline {3.15}{\ignorespaces Costo de los componentes del sistema (octubre 2026)}}{82}{table.caption.186}%
+\contentsline {table}{\numberline {3.1}{\ignorespaces Costo de placas compatibles con cámaras, a octubre de 2026}}{45}{table.caption.103}%
+\contentsline {table}{\numberline {3.2}{\ignorespaces Comparación técnica de placas \emph {Espressif} evaluadas para el sistema}}{45}{table.caption.104}%
+\contentsline {table}{\numberline {3.3}{\ignorespaces Señales de conexión entre el \emph {ESP32} y la cámara \emph {OV2640}}}{46}{table.caption.108}%
+\contentsline {table}{\numberline {3.4}{\ignorespaces Comparación de placas para el módulo central}}{49}{table.caption.114}%
+\contentsline {table}{\numberline {3.5}{\ignorespaces Conexiones de la tarjeta microSD}}{49}{table.caption.116}%
+\contentsline {table}{\numberline {3.6}{\ignorespaces Conexiones de la pantalla y del panel táctil}}{50}{table.caption.118}%
+\contentsline {table}{\numberline {3.7}{\ignorespaces Capas de una aplicación web}}{54}{table.caption.129}%
+\contentsline {table}{\numberline {3.8}{\ignorespaces Tiempos de las sesiones según el rol}}{63}{table.caption.142}%
+\contentsline {table}{\numberline {3.9}{\ignorespaces Tamaño del código compilado con \emph {React} y con \emph {Preact}}}{65}{table.caption.145}%
+\contentsline {table}{\numberline {3.10}{\ignorespaces Presupuesto de consumo de corriente con fuente de 5 voltios}}{76}{table.caption.165}%
+\contentsline {table}{\numberline {3.11}{\ignorespaces Presupuesto de consumo estimado}}{76}{table.caption.166}%
+\contentsline {table}{\numberline {3.12}{\ignorespaces Comparativa de alternativas de alimentación}}{77}{table.caption.168}%
+\contentsline {table}{\numberline {3.13}{\ignorespaces Parámetros de operación del módulo \emph {TP4056}}}{78}{table.caption.170}%
+\contentsline {table}{\numberline {3.14}{\ignorespaces Parámetros de operación del módulo \emph {MT3608}}}{78}{table.caption.171}%
+\contentsline {table}{\numberline {3.15}{\ignorespaces Consumo de corriente empírico con celda de litio}}{79}{table.caption.175}%
+\contentsline {table}{\numberline {3.16}{\ignorespaces Costo de los componentes del sistema (octubre 2026)}}{84}{table.caption.187}%
 \addvspace {10\p@ }

@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.8.5)  4 NOV 2026 21:59
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.8.5)  16 DEC 2026 18:13
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1501,7 +1501,7 @@ LaTeX Font Info:    Font shape `T1/cmbr/b/n' in size <20.74> not available
 (Font)              Font shape `T1/cmbr/bx/n' tried instead on input line 3.
 LaTeX Font Info:    Font shape `T1/cmbr/b/n' in size <14.4> not available
 (Font)              Font shape `T1/cmbr/bx/n' tried instead on input line 25.
-<figuras/tobiiglasses.png, id=557, 2312.64pt x 1541.76pt>
+<figuras/tobiiglasses.png, id=559, 2312.64pt x 1541.76pt>
 File: figuras/tobiiglasses.png Graphic file (type png)
 <use figuras/tobiiglasses.png>
 Package pdftex.def Info: figuras/tobiiglasses.png  used on input line 41.
@@ -1527,7 +1527,7 @@ LaTeX Info: Redefining \% on input line 276.
 Cap\'{\i }tulo 2.
 LaTeX Font Info:    Font shape `T1/cmbr/b/n' in size <12> not available
 (Font)              Font shape `T1/cmbr/bx/n' tried instead on input line 17.
-<figuras/eyetracking.png, id=587, 285.31593pt x 189.70876pt>
+<figuras/eyetracking.png, id=589, 285.31593pt x 189.70876pt>
 File: figuras/eyetracking.png Graphic file (type png)
 <use figuras/eyetracking.png>
 Package pdftex.def Info: figuras/eyetracking.png  used on input line 23.
@@ -1538,7 +1538,7 @@ Package pdftex.def Info: figuras/eyetracking.png  used on input line 23.
 
 
  <./figuras/eyetracking.png>]
-<figuras/templatematching2.png, id=599, 721.94719pt x 271.0125pt>
+<figuras/templatematching2.png, id=601, 721.94719pt x 271.0125pt>
 File: figuras/templatematching2.png Graphic file (type png)
 <use figuras/templatematching2.png>
 Package pdftex.def Info: figuras/templatematching2.png  used on input line 46.
@@ -1546,7 +1546,7 @@ Package pdftex.def Info: figuras/templatematching2.png  used on input line 46.
 LaTeX Info: Redefining \. on input line 50.
 LaTeX Info: Redefining \% on input line 50.
  [5]
-<figuras/resultadotemplate.png, id=607, 593.21625pt x 301.8778pt>
+<figuras/resultadotemplate.png, id=609, 593.21625pt x 301.8778pt>
 File: figuras/resultadotemplate.png Graphic file (type png)
 <use figuras/resultadotemplate.png>
 Package pdftex.def Info: figuras/resultadotemplate.png  used on input line 65.
@@ -1554,12 +1554,12 @@ Package pdftex.def Info: figuras/resultadotemplate.png  used on input line 65.
 LaTeX Info: Redefining \. on input line 133.
 LaTeX Info: Redefining \% on input line 133.
  [6 <./figuras/templatematching2.png> <./figuras/resultadotemplate.png>]
-<figuras/machinelearning.png, id=624, 285.31593pt x 95.6072pt>
+<figuras/machinelearning.png, id=626, 285.31593pt x 95.6072pt>
 File: figuras/machinelearning.png Graphic file (type png)
 <use figuras/machinelearning.png>
 Package pdftex.def Info: figuras/machinelearning.png  used on input line 139.
 (pdftex.def)             Requested size: 308.71107pt x 103.44678pt.
-<figuras/redneuronal.png, id=626, 380.42125pt x 191.71625pt>
+<figuras/redneuronal.png, id=628, 380.42125pt x 191.71625pt>
 File: figuras/redneuronal.png Graphic file (type png)
 <use figuras/redneuronal.png>
 Package pdftex.def Info: figuras/redneuronal.png  used on input line 150.
@@ -1567,747 +1567,765 @@ Package pdftex.def Info: figuras/redneuronal.png  used on input line 150.
 LaTeX Info: Redefining \. on input line 162.
 LaTeX Info: Redefining \% on input line 162.
  [7 <./figuras/machinelearning.png> <./figuras/redneuronal.png (PNG copy)>]
-<figuras/familiaesp.png, id=638, 433.62pt x 433.62pt>
+
+LaTeX Font Warning: Font shape `T1/cmbr/b/it' undefined
+(Font)              using `T1/cmbr/b/n' instead on input line 232.
+
+LaTeX Font Info:    Font shape `T1/cmbr/b/it' in size <10.95> not available
+(Font)              Font shape `T1/cmbr/bx/n' tried instead on input line 232.
+<figuras/familiaesp.png, id=642, 433.62pt x 433.62pt>
 File: figuras/familiaesp.png Graphic file (type png)
 <use figuras/familiaesp.png>
-Package pdftex.def Info: figuras/familiaesp.png  used on input line 238.
+Package pdftex.def Info: figuras/familiaesp.png  used on input line 242.
 (pdftex.def)             Requested size: 176.4044pt x 176.4025pt.
-LaTeX Info: Redefining \. on input line 242.
-LaTeX Info: Redefining \% on input line 242.
- [8]
-LaTeX Info: Redefining \. on input line 267.
-LaTeX Info: Redefining \% on input line 267.
+LaTeX Info: Redefining \. on input line 245.
+LaTeX Info: Redefining \% on input line 245.
+[8]
+LaTeX Info: Redefining \. on input line 270.
+LaTeX Info: Redefining \% on input line 270.
  [9 <./figuras/familiaesp.png>]
-<figuras/esp32cyd.png, id=651, 556.0775pt x 556.0775pt>
+LaTeX Font Info:    Font shape `T1/cmbr/b/n' in size <6> not available
+(Font)              Font shape `T1/cmbr/bx/n' tried instead on input line 272.
+
+
+LaTeX Font Warning: Font shape `T1/cmbr/bx/n' in size <6> not available
+(Font)              Font shape `T1/cmbr/sb/n' tried instead on input line 272.
+
+<figuras/esp32cyd.png, id=655, 556.0775pt x 556.0775pt>
 File: figuras/esp32cyd.png Graphic file (type png)
 <use figuras/esp32cyd.png>
-Package pdftex.def Info: figuras/esp32cyd.png  used on input line 270.
+Package pdftex.def Info: figuras/esp32cyd.png  used on input line 278.
 (pdftex.def)             Requested size: 176.4044pt x 176.40414pt.
-<figuras/esp32wifi.png, id=654, 803.0pt x 471.7625pt>
+LaTeX Info: Redefining \. on input line 295.
+LaTeX Info: Redefining \% on input line 295.
+[10 <./figuras/esp32cyd.png>]
+<figuras/esp32wifi.png, id=664, 803.0pt x 471.7625pt>
 File: figuras/esp32wifi.png Graphic file (type png)
 <use figuras/esp32wifi.png>
-Package pdftex.def Info: figuras/esp32wifi.png  used on input line 292.
+Package pdftex.def Info: figuras/esp32wifi.png  used on input line 302.
 (pdftex.def)             Requested size: 220.50887pt x 129.54433pt.
-LaTeX Info: Redefining \. on input line 296.
-LaTeX Info: Redefining \% on input line 296.
- [10 <./figuras/esp32cyd.png>]
 LaTeX Font Info:    Trying to load font information for TS1+cmbr on input line 
-304.
+314.
 
 (C:\Users\facuf\AppData\Local\Programs\MiKTeX\tex/latex/cmbright\ts1cmbr.fd
 File: ts1cmbr.fd 2005/04/13 v8.1 (WaS)
 )
-LaTeX Info: Redefining \. on input line 317.
-LaTeX Info: Redefining \% on input line 317.
+LaTeX Info: Redefining \. on input line 321.
+LaTeX Info: Redefining \% on input line 321.
 
 [11 <./figuras/esp32wifi.png>]
-<figuras/tcpip.png, id=673, 1755.55875pt x 1216.545pt>
+<figuras/tcpip.png, id=678, 1755.55875pt x 1216.545pt>
 File: figuras/tcpip.png Graphic file (type png)
 <use figuras/tcpip.png>
-Package pdftex.def Info: figuras/tcpip.png  used on input line 325.
+Package pdftex.def Info: figuras/tcpip.png  used on input line 335.
 (pdftex.def)             Requested size: 374.86777pt x 259.77003pt.
-LaTeX Info: Redefining \. on input line 355.
-LaTeX Info: Redefining \% on input line 355.
- [12 <./figuras/tcpip.png (PNG copy)>]
-<figuras/clienteservidor.png, id=687, 273.27094pt x 308.65312pt>
+LaTeX Info: Redefining \. on input line 339.
+LaTeX Info: Redefining \% on input line 339.
+ [12]
+<figuras/clienteservidor.png, id=691, 273.27094pt x 308.65312pt>
 File: figuras/clienteservidor.png Graphic file (type png)
 <use figuras/clienteservidor.png>
-Package pdftex.def Info: figuras/clienteservidor.png  used on input line 370.
+Package pdftex.def Info: figuras/clienteservidor.png  used on input line 382.
 (pdftex.def)             Requested size: 176.4044pt x 199.24692pt.
-LaTeX Info: Redefining \. on input line 382.
-LaTeX Info: Redefining \% on input line 382.
- [13 <./figuras/clienteservidor.png>]
-<figuras/patronmvc.png, id=694, 536.60475pt x 711.25725pt>
+LaTeX Info: Redefining \. on input line 385.
+LaTeX Info: Redefining \% on input line 385.
+ [13 <./figuras/tcpip.png (PNG copy)>]
+<figuras/patronmvc.png, id=698, 536.60475pt x 711.25725pt>
 File: figuras/patronmvc.png Graphic file (type png)
 <use figuras/patronmvc.png>
-Package pdftex.def Info: figuras/patronmvc.png  used on input line 389.
+Package pdftex.def Info: figuras/patronmvc.png  used on input line 401.
 (pdftex.def)             Requested size: 220.50887pt x 292.27939pt.
-LaTeX Info: Redefining \. on input line 403.
-LaTeX Info: Redefining \% on input line 403.
- [14 <./figuras/patronmvc.png>]
-<figuras/arquitecturaweb2.png, id=705, 625.58719pt x 465.23813pt>
+LaTeX Info: Redefining \. on input line 405.
+LaTeX Info: Redefining \% on input line 405.
+
+[14 <./figuras/clienteservidor.png>]
+<figuras/arquitecturaweb2.png, id=708, 625.58719pt x 465.23813pt>
 File: figuras/arquitecturaweb2.png Graphic file (type png)
 <use figuras/arquitecturaweb2.png>
-Package pdftex.def Info: figuras/arquitecturaweb2.png  used on input line 408.
+Package pdftex.def Info: figuras/arquitecturaweb2.png  used on input line 420.
 (pdftex.def)             Requested size: 286.65883pt x 213.18864pt.
-LaTeX Info: Redefining \. on input line 422.
-LaTeX Info: Redefining \% on input line 422.
- [15 <./figuras/arquitecturaweb2.png>]
-<figuras/capasbackend.png, id=715, 1387.43344pt x 322.20375pt>
+LaTeX Info: Redefining \. on input line 424.
+LaTeX Info: Redefining \% on input line 424.
+ [15 <./figuras/patronmvc.png>]
+LaTeX Info: Redefining \. on input line 439.
+LaTeX Info: Redefining \% on input line 439.
+ [16 <./figuras/arquitecturaweb2.png>]
+<figuras/capasbackend.png, id=724, 1387.43344pt x 322.20375pt>
 File: figuras/capasbackend.png Graphic file (type png)
 <use figuras/capasbackend.png>
-Package pdftex.def Info: figuras/capasbackend.png  used on input line 436.
+Package pdftex.def Info: figuras/capasbackend.png  used on input line 448.
 (pdftex.def)             Requested size: 441.01775pt x 102.419pt.
-LaTeX Info: Redefining \. on input line 452.
-LaTeX Info: Redefining \% on input line 452.
- [16 <./figuras/capasbackend.png>]
-<figuras/saltedhash.png, id=722, 1251.17438pt x 424.58624pt>
+LaTeX Info: Redefining \. on input line 468.
+LaTeX Info: Redefining \% on input line 468.
+ [17 <./figuras/capasbackend.png>]
+<figuras/saltedhash.png, id=732, 1251.17438pt x 424.58624pt>
 File: figuras/saltedhash.png Graphic file (type png)
 <use figuras/saltedhash.png>
-Package pdftex.def Info: figuras/saltedhash.png  used on input line 459.
+Package pdftex.def Info: figuras/saltedhash.png  used on input line 471.
 (pdftex.def)             Requested size: 441.01775pt x 149.65695pt.
-LaTeX Info: Redefining \. on input line 478.
-LaTeX Info: Redefining \% on input line 478.
- [17 <./figuras/saltedhash.png>]
-<figuras/modelorelacional.png, id=729, 1577.895pt x 548.0475pt>
+LaTeX Info: Redefining \. on input line 493.
+LaTeX Info: Redefining \% on input line 493.
+ [18 <./figuras/saltedhash.png>]
+<figuras/modelorelacional.png, id=739, 1577.895pt x 548.0475pt>
 File: figuras/modelorelacional.png Graphic file (type png)
 <use figuras/modelorelacional.png>
-Package pdftex.def Info: figuras/modelorelacional.png  used on input line 499.
+Package pdftex.def Info: figuras/modelorelacional.png  used on input line 511.
 (pdftex.def)             Requested size: 441.01775pt x 153.17628pt.
-LaTeX Info: Redefining \. on input line 513.
-LaTeX Info: Redefining \% on input line 513.
- [18 <./figuras/modelorelacional.png>])
+LaTeX Info: Redefining \. on input line 530.
+LaTeX Info: Redefining \% on input line 530.
+ [19 <./figuras/modelorelacional.png>])
 LaTeX Info: Redefining \. on input line 277.
 LaTeX Info: Redefining \% on input line 277.
- [19]
+ [20]
 \openout2 = `capitulos/capitulo3.aux'.
 
- (capitulos/capitulo3.tex
+
+(capitulos/capitulo3.tex
 Cap\'{\i }tulo 3.
-[20
+[21
 
 
 
 
 ]
-LaTeX Info: Redefining \. on input line 312.
-LaTeX Info: Redefining \% on input line 312.
- [21]
-<figuras/procesamientolocal.png, id=754, 4475.4703pt x 1458.95062pt>
+LaTeX Font Info:    Font shape `TS1/cmbr/b/n' in size <10.95> not available
+(Font)              Font shape `TS1/cmbr/bx/n' tried instead on input line 304.
+
+LaTeX Info: Redefining \. on input line 305.
+LaTeX Info: Redefining \% on input line 305.
+ [22]
+LaTeX Info: Redefining \. on input line 338.
+LaTeX Info: Redefining \% on input line 338.
+ [23]
+<figuras/procesamientolocal.png, id=770, 4475.4703pt x 1458.95062pt>
 File: figuras/procesamientolocal.png Graphic file (type png)
 <use figuras/procesamientolocal.png>
-Package pdftex.def Info: figuras/procesamientolocal.png  used on input line 333
+Package pdftex.def Info: figuras/procesamientolocal.png  used on input line 345
 .
 (pdftex.def)             Requested size: 396.91327pt x 129.38538pt.
-<figuras/procesamientoremoto.png, id=755, 4475.4703pt x 1490.56876pt>
+<figuras/procesamientoremoto.png, id=771, 4475.4703pt x 1490.56876pt>
 File: figuras/procesamientoremoto.png Graphic file (type png)
 <use figuras/procesamientoremoto.png>
-Package pdftex.def Info: figuras/procesamientoremoto.png  used on input line 34
-2.
+Package pdftex.def Info: figuras/procesamientoremoto.png  used on input line 35
+4.
 (pdftex.def)             Requested size: 396.91327pt x 132.18939pt.
-LaTeX Info: Redefining \. on input line 349.
-LaTeX Info: Redefining \% on input line 349.
- [22]
-LaTeX Info: Redefining \. on input line 361.
-LaTeX Info: Redefining \% on input line 361.
- [23 <./figuras/procesamientolocal.png> <./figuras/procesamientoremoto.png>]
-<figuras/oscuridadpupila.png, id=772, 161.85469pt x 143.03438pt>
+LaTeX Info: Redefining \. on input line 369.
+LaTeX Info: Redefining \% on input line 369.
+ [24 <./figuras/procesamientolocal.png> <./figuras/procesamientoremoto.png>]
+LaTeX Info: Redefining \. on input line 389.
+LaTeX Info: Redefining \% on input line 389.
+ [25]
+<figuras/oscuridadpupila.png, id=790, 161.85469pt x 143.03438pt>
 File: figuras/oscuridadpupila.png Graphic file (type png)
 <use figuras/oscuridadpupila.png>
-Package pdftex.def Info: figuras/oscuridadpupila.png  used on input line 379.
+Package pdftex.def Info: figuras/oscuridadpupila.png  used on input line 392.
 (pdftex.def)             Requested size: 220.50887pt x 194.8799pt.
-LaTeX Info: Redefining \. on input line 385.
-LaTeX Info: Redefining \% on input line 385.
- [24 <./figuras/oscuridadpupila.png>]
-<figuras/umbraloscuridad.png, id=781, 245.41687pt x 183.68625pt>
+<figuras/umbraloscuridad.png, id=792, 245.41687pt x 183.68625pt>
 File: figuras/umbraloscuridad.png Graphic file (type png)
 <use figuras/umbraloscuridad.png>
-Package pdftex.def Info: figuras/umbraloscuridad.png  used on input line 390.
+Package pdftex.def Info: figuras/umbraloscuridad.png  used on input line 403.
 (pdftex.def)             Requested size: 176.4044pt x 132.03535pt.
-<figuras/glint.png, id=784, 96.36pt x 96.36pt>
+LaTeX Info: Redefining \. on input line 409.
+LaTeX Info: Redefining \% on input line 409.
+ [26 <./figuras/oscuridadpupila.png> <./figuras/umbraloscuridad.png>]
+<figuras/glint.png, id=801, 96.36pt x 96.36pt>
 File: figuras/glint.png Graphic file (type png)
 <use figuras/glint.png>
-Package pdftex.def Info: figuras/glint.png  used on input line 407.
+Package pdftex.def Info: figuras/glint.png  used on input line 420.
 (pdftex.def)             Requested size: 88.20387pt x 88.2038pt.
-<figuras/glintdesplazado.png, id=785, 96.36pt x 96.36pt>
+<figuras/glintdesplazado.png, id=802, 96.36pt x 96.36pt>
 File: figuras/glintdesplazado.png Graphic file (type png)
 <use figuras/glintdesplazado.png>
-Package pdftex.def Info: figuras/glintdesplazado.png  used on input line 414.
+Package pdftex.def Info: figuras/glintdesplazado.png  used on input line 427.
 (pdftex.def)             Requested size: 88.20387pt x 88.2038pt.
-LaTeX Info: Redefining \. on input line 421.
-LaTeX Info: Redefining \% on input line 421.
- [25 <./figuras/umbraloscuridad.png>]
-<figuras/edgeimpulse.png, id=794, 1442.38875pt x 709.14937pt>
+<figuras/edgeimpulse.png, id=806, 1442.38875pt x 709.14937pt>
 File: figuras/edgeimpulse.png Graphic file (type png)
 <use figuras/edgeimpulse.png>
-Package pdftex.def Info: figuras/edgeimpulse.png  used on input line 432.
+Package pdftex.def Info: figuras/edgeimpulse.png  used on input line 445.
 (pdftex.def)             Requested size: 396.91327pt x 195.14111pt.
-<figuras/deteccionverduras2.png, id=796, 1084.05pt x 607.26875pt>
+LaTeX Info: Redefining \. on input line 449.
+LaTeX Info: Redefining \% on input line 449.
+ [27 <./figuras/glint.png> <./figuras/glintdesplazado.png>]
+<figuras/deteccionverduras2.png, id=815, 1084.05pt x 607.26875pt>
 File: figuras/deteccionverduras2.png Graphic file (type png)
 <use figuras/deteccionverduras2.png>
-Package pdftex.def Info: figuras/deteccionverduras2.png  used on input line 443
+Package pdftex.def Info: figuras/deteccionverduras2.png  used on input line 456
 .
 (pdftex.def)             Requested size: 220.50887pt x 123.51794pt.
-LaTeX Info: Redefining \. on input line 447.
-LaTeX Info: Redefining \% on input line 447.
- [26 <./figuras/glint.png> <./figuras/glintdesplazado.png> <./figuras/edgeimpul
-se.png>]
-<figuras/edgetiempos035.png, id=807, 873.2625pt x 219.06844pt>
+LaTeX Info: Redefining \. on input line 465.
+LaTeX Info: Redefining \% on input line 465.
+ [28 <./figuras/edgeimpulse.png> <./figuras/deteccionverduras2.png>]
+<figuras/edgetiempos035.png, id=824, 873.2625pt x 219.06844pt>
 File: figuras/edgetiempos035.png Graphic file (type png)
 <use figuras/edgetiempos035.png>
-Package pdftex.def Info: figuras/edgetiempos035.png  used on input line 460.
+Package pdftex.def Info: figuras/edgetiempos035.png  used on input line 473.
 (pdftex.def)             Requested size: 308.71107pt x 77.44391pt.
 LaTeX Font Info:    Font shape `T1/cmbr/m/it' in size <9> not available
-(Font)              Font shape `T1/cmbr/m/sl' tried instead on input line 461.
-<figuras/edgetiempos01.png, id=808, 873.2625pt x 215.30438pt>
+(Font)              Font shape `T1/cmbr/m/sl' tried instead on input line 474.
+<figuras/edgetiempos01.png, id=825, 873.2625pt x 215.30438pt>
 File: figuras/edgetiempos01.png Graphic file (type png)
 <use figuras/edgetiempos01.png>
-Package pdftex.def Info: figuras/edgetiempos01.png  used on input line 469.
+Package pdftex.def Info: figuras/edgetiempos01.png  used on input line 482.
 (pdftex.def)             Requested size: 308.71107pt x 76.11327pt.
-LaTeX Info: Redefining \. on input line 476.
-LaTeX Info: Redefining \% on input line 476.
- [27 <./figuras/deteccionverduras2.png>]
-<figuras/entornogooglecolab2.png, id=818, 857.45343pt x 588.69937pt>
+LaTeX Info: Redefining \. on input line 506.
+LaTeX Info: Redefining \% on input line 506.
+ [29 <./figuras/edgetiempos035.png> <./figuras/edgetiempos01.png>]
+<figuras/entornogooglecolab2.png, id=838, 857.45343pt x 588.69937pt>
 File: figuras/entornogooglecolab2.png Graphic file (type png)
 <use figuras/entornogooglecolab2.png>
-Package pdftex.def Info: figuras/entornogooglecolab2.png  used on input line 49
-9.
+Package pdftex.def Info: figuras/entornogooglecolab2.png  used on input line 51
+7.
 (pdftex.def)             Requested size: 330.7633pt x 227.0946pt.
-LaTeX Info: Redefining \. on input line 503.
-LaTeX Info: Redefining \% on input line 503.
- [28 <./figuras/edgetiempos035.png> <./figuras/edgetiempos01.png>]
-<figuras/fotosojos2.png, id=831, 557.83406pt x 441.14813pt>
+<figuras/fotosojos2.png, id=840, 557.83406pt x 441.14813pt>
 File: figuras/fotosojos2.png Graphic file (type png)
 <use figuras/fotosojos2.png>
-Package pdftex.def Info: figuras/fotosojos2.png  used on input line 510.
+Package pdftex.def Info: figuras/fotosojos2.png  used on input line 528.
 (pdftex.def)             Requested size: 308.71107pt x 244.14005pt.
-LaTeX Info: Redefining \. on input line 514.
-LaTeX Info: Redefining \% on input line 514.
- [29 <./figuras/entornogooglecolab2.png>]
-<figuras/etiquetas.png, id=838, 398.99063pt x 456.95718pt>
+LaTeX Info: Redefining \. on input line 532.
+LaTeX Info: Redefining \% on input line 532.
+ [30 <./figuras/entornogooglecolab2.png>]
+<figuras/etiquetas.png, id=851, 398.99063pt x 456.95718pt>
 File: figuras/etiquetas.png Graphic file (type png)
 <use figuras/etiquetas.png>
-Package pdftex.def Info: figuras/etiquetas.png  used on input line 519.
+Package pdftex.def Info: figuras/etiquetas.png  used on input line 537.
 (pdftex.def)             Requested size: 220.50887pt x 252.54742pt.
-LaTeX Info: Redefining \. on input line 530.
-LaTeX Info: Redefining \% on input line 530.
- [30 <./figuras/fotosojos2.png> <./figuras/etiquetas.png>]
+LaTeX Info: Redefining \. on input line 548.
+LaTeX Info: Redefining \% on input line 548.
+ [31 <./figuras/fotosojos2.png> <./figuras/etiquetas.png>]
 LaTeX Font Info:    Trying to load font information for T1+cmtl on input line 5
-40.
+58.
 
 (C:\Users\facuf\AppData\Local\Programs\MiKTeX\tex/latex/cmbright\t1cmtl.fd
 File: t1cmtl.fd 2005/04/13 v8.1 (WaS)
 )
-<figuras/resultadoscolab.png, id=848, 1135.99406pt x 338.01282pt>
+<figuras/resultadoscolab.png, id=860, 1135.99406pt x 338.01282pt>
 File: figuras/resultadoscolab.png Graphic file (type png)
 <use figuras/resultadoscolab.png>
-Package pdftex.def Info: figuras/resultadoscolab.png  used on input line 548.
+Package pdftex.def Info: figuras/resultadoscolab.png  used on input line 566.
 (pdftex.def)             Requested size: 441.01775pt x 131.22617pt.
-<figuras/maximoerror.png, id=850, 197.23688pt x 222.8325pt>
+<figuras/maximoerror.png, id=862, 197.23688pt x 222.8325pt>
 File: figuras/maximoerror.png Graphic file (type png)
 <use figuras/maximoerror.png>
-Package pdftex.def Info: figuras/maximoerror.png  used on input line 557.
+Package pdftex.def Info: figuras/maximoerror.png  used on input line 575.
 (pdftex.def)             Requested size: 110.25443pt x 124.56093pt.
-LaTeX Info: Redefining \. on input line 561.
-LaTeX Info: Redefining \% on input line 561.
+LaTeX Info: Redefining \. on input line 579.
+LaTeX Info: Redefining \% on input line 579.
 
-[31 <./figuras/resultadoscolab.png>]
-LaTeX Info: Redefining \. on input line 587.
-LaTeX Info: Redefining \% on input line 587.
- [32 <./figuras/maximoerror.png>]
-<figuras/deteccion_rostro_mediapipe.png, id=882, 300.3722pt x 168.63pt>
+[32 <./figuras/resultadoscolab.png>]
+LaTeX Info: Redefining \. on input line 603.
+LaTeX Info: Redefining \% on input line 603.
+ [33 <./figuras/maximoerror.png>]
+<figuras/deteccion_rostro_mediapipe.png, id=898, 300.3722pt x 168.63pt>
 File: figuras/deteccion_rostro_mediapipe.png Graphic file (type png)
 <use figuras/deteccion_rostro_mediapipe.png>
 Package pdftex.def Info: figuras/deteccion_rostro_mediapipe.png  used on input 
-line 592.
+line 614.
 (pdftex.def)             Requested size: 220.50887pt x 123.79874pt.
-<figuras/deteccion_rostro_webgazer.png, id=883, 213.04594pt x 167.12437pt>
+<figuras/deteccion_rostro_webgazer.png, id=899, 213.04594pt x 167.12437pt>
 File: figuras/deteccion_rostro_webgazer.png Graphic file (type png)
 <use figuras/deteccion_rostro_webgazer.png>
 Package pdftex.def Info: figuras/deteccion_rostro_webgazer.png  used on input l
-ine 599.
+ine 621.
 (pdftex.def)             Requested size: 176.4044pt x 138.38931pt.
-LaTeX Info: Redefining \. on input line 606.
-LaTeX Info: Redefining \% on input line 606.
- [33 <./figuras/deteccion_rostro_mediapipe.png> <./figuras/deteccion_rostro_web
+LaTeX Info: Redefining \. on input line 628.
+LaTeX Info: Redefining \% on input line 628.
+ [34 <./figuras/deteccion_rostro_mediapipe.png> <./figuras/deteccion_rostro_web
 gazer.png>]
-<figuras/houghfuncionando.png, id=895, 91.84312pt x 88.07906pt>
+LaTeX Info: Redefining \. on input line 644.
+LaTeX Info: Redefining \% on input line 644.
+ [35]
+<figuras/houghfuncionando.png, id=916, 91.84312pt x 88.07906pt>
 File: figuras/houghfuncionando.png Graphic file (type png)
 <use figuras/houghfuncionando.png>
-Package pdftex.def Info: figuras/houghfuncionando.png  used on input line 629.
+Package pdftex.def Info: figuras/houghfuncionando.png  used on input line 651.
 (pdftex.def)             Requested size: 110.25443pt x 105.7427pt.
-<figuras/houghcerrado.png, id=896, 94.10156pt x 90.3375pt>
+<figuras/houghcerrado.png, id=917, 94.10156pt x 90.3375pt>
 File: figuras/houghcerrado.png Graphic file (type png)
 <use figuras/houghcerrado.png>
-Package pdftex.def Info: figuras/houghcerrado.png  used on input line 636.
+Package pdftex.def Info: figuras/houghcerrado.png  used on input line 658.
 (pdftex.def)             Requested size: 110.25443pt x 105.85156pt.
-<figuras/houghfalso.png, id=897, 92.59593pt x 91.09032pt>
+<figuras/houghfalso.png, id=918, 92.59593pt x 91.09032pt>
 File: figuras/houghfalso.png Graphic file (type png)
 <use figuras/houghfalso.png>
-Package pdftex.def Info: figuras/houghfalso.png  used on input line 643.
+Package pdftex.def Info: figuras/houghfalso.png  used on input line 665.
 (pdftex.def)             Requested size: 110.25443pt x 108.46272pt.
-LaTeX Info: Redefining \. on input line 650.
-LaTeX Info: Redefining \% on input line 650.
- [34]
-LaTeX Info: Redefining \. on input line 676.
-LaTeX Info: Redefining \% on input line 676.
- [35 <./figuras/houghfuncionando.png> <./figuras/houghcerrado.png> <./figuras/h
+LaTeX Info: Redefining \. on input line 689.
+LaTeX Info: Redefining \% on input line 689.
+ [36 <./figuras/houghfuncionando.png> <./figuras/houghcerrado.png> <./figuras/h
 oughfalso.png>]
-<figuras/plantillasconir.png, id=916, 490.83376pt x 110.66344pt>
+<figuras/plantillasconir.png, id=932, 490.83376pt x 110.66344pt>
 File: figuras/plantillasconir.png Graphic file (type png)
 <use figuras/plantillasconir.png>
-Package pdftex.def Info: figuras/plantillasconir.png  used on input line 691.
+Package pdftex.def Info: figuras/plantillasconir.png  used on input line 713.
 (pdftex.def)             Requested size: 374.86777pt x 84.52046pt.
-<figuras/streamsinir.png, id=919, 164.86594pt x 169.38281pt>
+LaTeX Info: Redefining \. on input line 732.
+LaTeX Info: Redefining \% on input line 732.
+ [37 <./figuras/plantillasconir.png>]
+<figuras/streamsinir.png, id=942, 164.86594pt x 169.38281pt>
 File: figuras/streamsinir.png Graphic file (type png)
 <use figuras/streamsinir.png>
-Package pdftex.def Info: figuras/streamsinir.png  used on input line 715.
+Package pdftex.def Info: figuras/streamsinir.png  used on input line 737.
 (pdftex.def)             Requested size: 110.25443pt x 113.27911pt.
-<figuras/streamconir.png, id=920, 172.39406pt x 169.38281pt>
+<figuras/streamconir.png, id=943, 172.39406pt x 169.38281pt>
 File: figuras/streamconir.png Graphic file (type png)
 <use figuras/streamconir.png>
-Package pdftex.def Info: figuras/streamconir.png  used on input line 722.
+Package pdftex.def Info: figuras/streamconir.png  used on input line 744.
 (pdftex.def)             Requested size: 110.25443pt x 108.32967pt.
-LaTeX Info: Redefining \. on input line 729.
-LaTeX Info: Redefining \% on input line 729.
- [36 <./figuras/plantillasconir.png>]
-<figuras/sliderconir.png, id=931, 188.20313pt x 243.15843pt>
+<figuras/sliderconir.png, id=947, 188.20313pt x 243.15843pt>
 File: figuras/sliderconir.png Graphic file (type png)
 <use figuras/sliderconir.png>
-Package pdftex.def Info: figuras/sliderconir.png  used on input line 746.
+Package pdftex.def Info: figuras/sliderconir.png  used on input line 768.
 (pdftex.def)             Requested size: 132.30666pt x 170.9518pt.
-LaTeX Info: Redefining \. on input line 750.
-LaTeX Info: Redefining \% on input line 750.
- [37 <./figuras/streamsinir.png> <./figuras/streamconir.png>]
-<figuras/diagramadebloques.png, id=940, 469.15276pt x 242.1045pt>
+LaTeX Info: Redefining \. on input line 772.
+LaTeX Info: Redefining \% on input line 772.
+ [38 <./figuras/streamsinir.png> <./figuras/streamconir.png>]
+<figuras/diagramadebloques.png, id=956, 469.15276pt x 242.1045pt>
 File: figuras/diagramadebloques.png Graphic file (type png)
 <use figuras/diagramadebloques.png>
-Package pdftex.def Info: figuras/diagramadebloques.png  used on input line 760.
+Package pdftex.def Info: figuras/diagramadebloques.png  used on input line 782.
 
 (pdftex.def)             Requested size: 441.01775pt x 227.59673pt.
-LaTeX Info: Redefining \. on input line 766.
-LaTeX Info: Redefining \% on input line 766.
- [38 <./figuras/sliderconir.png> <./figuras/diagramadebloques.png>]
-LaTeX Info: Redefining \. on input line 794.
-LaTeX Info: Redefining \% on input line 794.
- [39]
-LaTeX Info: Redefining \. on input line 833.
-LaTeX Info: Redefining \% on input line 833.
+LaTeX Info: Redefining \. on input line 788.
+LaTeX Info: Redefining \% on input line 788.
+ [39 <./figuras/sliderconir.png> <./figuras/diagramadebloques.png>]
+LaTeX Info: Redefining \. on input line 816.
+LaTeX Info: Redefining \% on input line 816.
  [40]
-<figuras/mapa_memoria.pdf, id=958, 488.225pt x 258.60715pt>
+LaTeX Info: Redefining \. on input line 858.
+LaTeX Info: Redefining \% on input line 858.
+ [41]
+<figuras/mapa_memoria.pdf, id=974, 488.225pt x 258.60715pt>
 File: figuras/mapa_memoria.pdf Graphic file (type pdf)
 <use figuras/mapa_memoria.pdf>
-Package pdftex.def Info: figuras/mapa_memoria.pdf  used on input line 860.
+Package pdftex.def Info: figuras/mapa_memoria.pdf  used on input line 886.
 (pdftex.def)             Requested size: 441.01775pt x 233.60056pt.
-LaTeX Info: Redefining \. on input line 868.
-LaTeX Info: Redefining \% on input line 868.
- [41 <./figuras/mapa_memoria.pdf>]
-LaTeX Info: Redefining \. on input line 898.
-LaTeX Info: Redefining \% on input line 898.
+LaTeX Info: Redefining \. on input line 894.
+LaTeX Info: Redefining \% on input line 894.
+ [42 <./figuras/mapa_memoria.pdf>]
+LaTeX Info: Redefining \. on input line 919.
+LaTeX Info: Redefining \% on input line 919.
 
-[42]
-<figuras/esp32cam.png, id=1095, 376.40625pt x 324.46219pt>
+[43]
+<figuras/esp32cam.png, id=1111, 376.40625pt x 324.46219pt>
 File: figuras/esp32cam.png Graphic file (type png)
 <use figuras/esp32cam.png>
-Package pdftex.def Info: figuras/esp32cam.png  used on input line 904.
+Package pdftex.def Info: figuras/esp32cam.png  used on input line 938.
 (pdftex.def)             Requested size: 132.30666pt x 114.04865pt.
-LaTeX Info: Redefining \. on input line 936.
-LaTeX Info: Redefining \% on input line 936.
- [43 <./figuras/esp32cam.png>]
-<figuras/ov2640.png, id=1105, 725.71124pt x 648.17157pt>
-File: figuras/ov2640.png Graphic file (type png)
-<use figuras/ov2640.png>
-Package pdftex.def Info: figuras/ov2640.png  used on input line 941.
-(pdftex.def)             Requested size: 132.30666pt x 118.16916pt.
-
-Overfull \hbox (25.51654pt too wide) in paragraph at lines 956--975
+LaTeX Info: Redefining \. on input line 946.
+LaTeX Info: Redefining \% on input line 946.
+ [44 <./figuras/esp32cam.png>]
+Overfull \hbox (9.47324pt too wide) in paragraph at lines 975--988
  [][] 
  []
 
-<figuras/conexion_camara.pdf, id=1107, 267.82059pt x 298.61862pt>
+<figuras/ov2640.png, id=1120, 725.71124pt x 648.17157pt>
+File: figuras/ov2640.png Graphic file (type png)
+<use figuras/ov2640.png>
+Package pdftex.def Info: figuras/ov2640.png  used on input line 999.
+(pdftex.def)             Requested size: 132.30666pt x 118.16916pt.
+LaTeX Info: Redefining \. on input line 1003.
+LaTeX Info: Redefining \% on input line 1003.
+[45]
+Overfull \hbox (25.51654pt too wide) in paragraph at lines 1014--1033
+ [][] 
+ []
+
+<figuras/conexion_camara.pdf, id=1127, 267.82059pt x 298.61862pt>
 File: figuras/conexion_camara.pdf Graphic file (type pdf)
 <use figuras/conexion_camara.pdf>
-Package pdftex.def Info: figuras/conexion_camara.pdf  used on input line 979.
+Package pdftex.def Info: figuras/conexion_camara.pdf  used on input line 1037.
 (pdftex.def)             Requested size: 286.65883pt x 319.62813pt.
-LaTeX Info: Redefining \. on input line 983.
-LaTeX Info: Redefining \% on input line 983.
-[44 <./figuras/ov2640.png>]
-LaTeX Info: Redefining \. on input line 998.
-LaTeX Info: Redefining \% on input line 998.
- [45 <./figuras/conexion_camara.pdf>]
-<figuras/onx3248g035.png, id=1197, 1423.3175pt x 1028.84375pt>
+LaTeX Info: Redefining \. on input line 1041.
+LaTeX Info: Redefining \% on input line 1041.
+[46 <./figuras/ov2640.png>]
+LaTeX Info: Redefining \. on input line 1056.
+LaTeX Info: Redefining \% on input line 1056.
+ [47 <./figuras/conexion_camara.pdf>]
+<figuras/onx3248g035.png, id=1217, 1423.3175pt x 1028.84375pt>
 File: figuras/onx3248g035.png Graphic file (type png)
 <use figuras/onx3248g035.png>
-Package pdftex.def Info: figuras/onx3248g035.png  used on input line 1006.
+Package pdftex.def Info: figuras/onx3248g035.png  used on input line 1064.
 (pdftex.def)             Requested size: 264.61333pt x 191.27504pt.
-
-
-LaTeX Font Warning: Font shape `T1/cmbr/b/it' undefined
-(Font)              using `T1/cmbr/b/n' instead on input line 1021.
-
-LaTeX Font Info:    Font shape `T1/cmbr/b/it' in size <10.95> not available
-(Font)              Font shape `T1/cmbr/bx/n' tried instead on input line 1021.
-
-LaTeX Info: Redefining \. on input line 1039.
-LaTeX Info: Redefining \% on input line 1039.
-[46 <./figuras/onx3248g035.png (PNG copy)>]
-LaTeX Info: Redefining \. on input line 1101.
-LaTeX Info: Redefining \% on input line 1101.
- [47]
-<figuras/conexiones_onx.pdf, id=1211, 364.45961pt x 308.57784pt>
+LaTeX Info: Redefining \. on input line 1097.
+LaTeX Info: Redefining \% on input line 1097.
+ [48 <./figuras/onx3248g035.png (PNG copy)>]
+LaTeX Info: Redefining \. on input line 1159.
+LaTeX Info: Redefining \% on input line 1159.
+ [49]
+<figuras/conexiones_onx.pdf, id=1232, 364.45961pt x 308.57784pt>
 File: figuras/conexiones_onx.pdf Graphic file (type pdf)
 <use figuras/conexiones_onx.pdf>
-Package pdftex.def Info: figuras/conexiones_onx.pdf  used on input line 1106.
+Package pdftex.def Info: figuras/conexiones_onx.pdf  used on input line 1164.
 (pdftex.def)             Requested size: 374.86777pt x 317.40553pt.
-LaTeX Info: Redefining \. on input line 1120.
-LaTeX Info: Redefining \% on input line 1120.
- [48 <./figuras/conexiones_onx.pdf>]
-<figuras/red_wifi.png, id=1305, 574.68176pt x 338.74147pt>
+LaTeX Info: Redefining \. on input line 1178.
+LaTeX Info: Redefining \% on input line 1178.
+ [50 <./figuras/conexiones_onx.pdf>]
+<figuras/red_wifi.png, id=1325, 574.68176pt x 338.74147pt>
 File: figuras/red_wifi.png Graphic file (type png)
 <use figuras/red_wifi.png>
-Package pdftex.def Info: figuras/red_wifi.png  used on input line 1125.
+Package pdftex.def Info: figuras/red_wifi.png  used on input line 1183.
 (pdftex.def)             Requested size: 441.01775pt x 259.96338pt.
-LaTeX Info: Redefining \. on input line 1133.
-LaTeX Info: Redefining \% on input line 1133.
- [49 <./figuras/red_wifi.png (PNG copy)>]
-LaTeX Info: Redefining \. on input line 1162.
-LaTeX Info: Redefining \% on input line 1162.
- [50]
-<figuras/transmision_video.png, id=1318, 994.46532pt x 326.72063pt>
+LaTeX Info: Redefining \. on input line 1191.
+LaTeX Info: Redefining \% on input line 1191.
+ [51 <./figuras/red_wifi.png (PNG copy)>]
+LaTeX Info: Redefining \. on input line 1220.
+LaTeX Info: Redefining \% on input line 1220.
+ [52]
+<figuras/transmision_video.png, id=1338, 994.46532pt x 326.72063pt>
 File: figuras/transmision_video.png Graphic file (type png)
 <use figuras/transmision_video.png>
-Package pdftex.def Info: figuras/transmision_video.png  used on input line 1169
+Package pdftex.def Info: figuras/transmision_video.png  used on input line 1227
 .
 (pdftex.def)             Requested size: 441.01775pt x 144.89417pt.
-LaTeX Info: Redefining \. on input line 1186.
-LaTeX Info: Redefining \% on input line 1186.
- [51 <./figuras/transmision_video.png>]
-<figuras/comunicacion_central.pdf, id=1327, 444.04898pt x 178.88731pt>
+LaTeX Info: Redefining \. on input line 1244.
+LaTeX Info: Redefining \% on input line 1244.
+ [53 <./figuras/transmision_video.png>]
+<figuras/comunicacion_central.pdf, id=1347, 444.04898pt x 178.88731pt>
 File: figuras/comunicacion_central.pdf Graphic file (type pdf)
 <use figuras/comunicacion_central.pdf>
 Package pdftex.def Info: figuras/comunicacion_central.pdf  used on input line 1
-189.
+247.
 (pdftex.def)             Requested size: 441.01775pt x 177.67218pt.
 
-Overfull \hbox (0.76033pt too wide) in paragraph at lines 1205--1205
+Overfull \hbox (0.76033pt too wide) in paragraph at lines 1263--1263
 []|\T1/cmbr/bx/n/10.95 Lenguaje|  
  []
 
 
-Overfull \hbox (6.7691pt too wide) in paragraph at lines 1207--1208
+Overfull \hbox (6.7691pt too wide) in paragraph at lines 1265--1266
 []|\T1/cmbr/m/sc/10.95 Almacenamiento 
  []
 
 
-Overfull \hbox (4.23546pt too wide) in paragraph at lines 1203--1214
+Overfull \hbox (4.23546pt too wide) in paragraph at lines 1261--1272
  [][] 
  []
 
-LaTeX Info: Redefining \. on input line 1218.
-LaTeX Info: Redefining \% on input line 1218.
-[52 <./figuras/comunicacion_central.pdf>]
-LaTeX Info: Redefining \. on input line 1254.
-LaTeX Info: Redefining \% on input line 1254.
- [53]
-<figuras/dbbrowser.png, id=1441, 621.07031pt x 377.15906pt>
+LaTeX Info: Redefining \. on input line 1276.
+LaTeX Info: Redefining \% on input line 1276.
+[54 <./figuras/comunicacion_central.pdf>]
+LaTeX Info: Redefining \. on input line 1312.
+LaTeX Info: Redefining \% on input line 1312.
+ [55]
+<figuras/dbbrowser.png, id=1462, 621.07031pt x 377.15906pt>
 File: figuras/dbbrowser.png Graphic file (type png)
 <use figuras/dbbrowser.png>
-Package pdftex.def Info: figuras/dbbrowser.png  used on input line 1274.
+Package pdftex.def Info: figuras/dbbrowser.png  used on input line 1332.
 (pdftex.def)             Requested size: 374.86777pt x 227.64384pt.
-LaTeX Info: Redefining \. on input line 1303.
-LaTeX Info: Redefining \% on input line 1303.
- [54 <./figuras/dbbrowser.png>]
-<figuras/estadoscuestionario.png, id=1450, 2328.7pt x 762.85pt>
+LaTeX Info: Redefining \. on input line 1361.
+LaTeX Info: Redefining \% on input line 1361.
+ [56 <./figuras/dbbrowser.png>]
+<figuras/estadoscuestionario.png, id=1470, 2328.7pt x 762.85pt>
 File: figuras/estadoscuestionario.png Graphic file (type png)
 <use figuras/estadoscuestionario.png>
-Package pdftex.def Info: figuras/estadoscuestionario.png  used on input line 13
-66.
+Package pdftex.def Info: figuras/estadoscuestionario.png  used on input line 14
+24.
 (pdftex.def)             Requested size: 441.01775pt x 144.46576pt.
-LaTeX Info: Redefining \. on input line 1370.
-LaTeX Info: Redefining \% on input line 1370.
+LaTeX Info: Redefining \. on input line 1428.
+LaTeX Info: Redefining \% on input line 1428.
 
-[55]
-<figuras/esquemadb.png, id=1456, 2001.72844pt x 590.205pt>
+[57]
+<figuras/esquemadb.png, id=1476, 2001.72844pt x 590.205pt>
 File: figuras/esquemadb.png Graphic file (type png)
 <use figuras/esquemadb.png>
-Package pdftex.def Info: figuras/esquemadb.png  used on input line 1412.
+Package pdftex.def Info: figuras/esquemadb.png  used on input line 1470.
 (pdftex.def)             Requested size: 441.01775pt x 130.0256pt.
-LaTeX Info: Redefining \. on input line 1416.
-LaTeX Info: Redefining \% on input line 1416.
- [56 <./figuras/estadoscuestionario.png (PNG copy)>]
-LaTeX Info: Redefining \. on input line 1438.
-LaTeX Info: Redefining \% on input line 1438.
- [57 <./figuras/esquemadb.png>]
-LaTeX Info: Redefining \. on input line 1494.
-LaTeX Info: Redefining \% on input line 1494.
- [58]
-LaTeX Info: Redefining \. on input line 1524.
-LaTeX Info: Redefining \% on input line 1524.
- [59]
-LaTeX Info: Redefining \. on input line 1556.
-LaTeX Info: Redefining \% on input line 1556.
+LaTeX Info: Redefining \. on input line 1474.
+LaTeX Info: Redefining \% on input line 1474.
+ [58 <./figuras/estadoscuestionario.png (PNG copy)>]
+LaTeX Info: Redefining \. on input line 1496.
+LaTeX Info: Redefining \% on input line 1496.
+ [59 <./figuras/esquemadb.png>]
+LaTeX Info: Redefining \. on input line 1552.
+LaTeX Info: Redefining \% on input line 1552.
  [60]
-LaTeX Info: Redefining \. on input line 1606.
-LaTeX Info: Redefining \% on input line 1606.
+LaTeX Info: Redefining \. on input line 1582.
+LaTeX Info: Redefining \% on input line 1582.
  [61]
-LaTeX Info: Redefining \. on input line 1638.
-LaTeX Info: Redefining \% on input line 1638.
+LaTeX Info: Redefining \. on input line 1614.
+LaTeX Info: Redefining \% on input line 1614.
  [62]
-<figuras/estructurafront2.png, id=1505, 1868.48062pt x 2036.35782pt>
+LaTeX Info: Redefining \. on input line 1664.
+LaTeX Info: Redefining \% on input line 1664.
+ [63]
+LaTeX Info: Redefining \. on input line 1696.
+LaTeX Info: Redefining \% on input line 1696.
+ [64]
+<figuras/estructurafront2.png, id=1525, 1868.48062pt x 2036.35782pt>
 File: figuras/estructurafront2.png Graphic file (type png)
 <use figuras/estructurafront2.png>
-Package pdftex.def Info: figuras/estructurafront2.png  used on input line 1660.
+Package pdftex.def Info: figuras/estructurafront2.png  used on input line 1718.
 
 (pdftex.def)             Requested size: 330.7633pt x 360.4695pt.
-LaTeX Info: Redefining \. on input line 1667.
-LaTeX Info: Redefining \% on input line 1667.
- [63 <./figuras/estructurafront2.png>]
-<figuras/recepciondedatos.png, id=1514, 2296.58pt x 1268.74pt>
+LaTeX Info: Redefining \. on input line 1725.
+LaTeX Info: Redefining \% on input line 1725.
+ [65 <./figuras/estructurafront2.png>]
+<figuras/recepciondedatos.png, id=1534, 2296.58pt x 1268.74pt>
 File: figuras/recepciondedatos.png Graphic file (type png)
 <use figuras/recepciondedatos.png>
-Package pdftex.def Info: figuras/recepciondedatos.png  used on input line 1686.
+Package pdftex.def Info: figuras/recepciondedatos.png  used on input line 1744.
 
 (pdftex.def)             Requested size: 330.7633pt x 182.7139pt.
-LaTeX Info: Redefining \. on input line 1695.
-LaTeX Info: Redefining \% on input line 1695.
+LaTeX Info: Redefining \. on input line 1753.
+LaTeX Info: Redefining \% on input line 1753.
 
-[64 <./figuras/recepciondedatos.png>]
-LaTeX Info: Redefining \. on input line 1721.
-LaTeX Info: Redefining \% on input line 1721.
- [65]
-<figuras/pantallasacceso.png, id=1529, 2454.771pt x 1084.65225pt>
+[66 <./figuras/recepciondedatos.png>]
+LaTeX Info: Redefining \. on input line 1779.
+LaTeX Info: Redefining \% on input line 1779.
+ [67]
+<figuras/pantallasacceso.png, id=1550, 2454.771pt x 1084.65225pt>
 File: figuras/pantallasacceso.png Graphic file (type png)
 <use figuras/pantallasacceso.png>
-Package pdftex.def Info: figuras/pantallasacceso.png  used on input line 1739.
+Package pdftex.def Info: figuras/pantallasacceso.png  used on input line 1797.
 (pdftex.def)             Requested size: 83.67365pt x 156.49014pt.
 File: figuras/pantallasacceso.png Graphic file (type png)
 <use figuras/pantallasacceso.png>
-Package pdftex.def Info: figuras/pantallasacceso.png  used on input line 1746.
+Package pdftex.def Info: figuras/pantallasacceso.png  used on input line 1804.
 (pdftex.def)             Requested size: 81.68143pt x 156.49014pt.
 File: figuras/pantallasacceso.png Graphic file (type png)
 <use figuras/pantallasacceso.png>
-Package pdftex.def Info: figuras/pantallasacceso.png  used on input line 1753.
+Package pdftex.def Info: figuras/pantallasacceso.png  used on input line 1811.
 (pdftex.def)             Requested size: 93.81592pt x 156.49014pt.
 File: figuras/pantallasacceso.png Graphic file (type png)
 <use figuras/pantallasacceso.png>
-Package pdftex.def Info: figuras/pantallasacceso.png  used on input line 1760.
+Package pdftex.def Info: figuras/pantallasacceso.png  used on input line 1818.
 (pdftex.def)             Requested size: 77.87807pt x 156.49014pt.
 File: figuras/pantallasacceso.png Graphic file (type png)
 <use figuras/pantallasacceso.png>
-Package pdftex.def Info: figuras/pantallasacceso.png  used on input line 1767.
+Package pdftex.def Info: figuras/pantallasacceso.png  used on input line 1825.
 (pdftex.def)             Requested size: 74.07472pt x 156.49014pt.
 
-Underfull \hbox (badness 7869) in paragraph at lines 1768--1768
+Underfull \hbox (badness 7869) in paragraph at lines 1826--1826
  []\T1/cmbr/m/sc/9 (e) |Re-cu-pe-ra-ción 
  []
 
-LaTeX Info: Redefining \. on input line 1786.
-LaTeX Info: Redefining \% on input line 1786.
-[66 <./figuras/pantallasacceso.png>]
-<figuras/pantallasalumno.png, id=1552, 2004.73969pt x 1410.0178pt>
+LaTeX Info: Redefining \. on input line 1844.
+LaTeX Info: Redefining \% on input line 1844.
+[68 <./figuras/pantallasacceso.png>]
+<figuras/pantallasalumno.png, id=1572, 2004.73969pt x 1410.0178pt>
 File: figuras/pantallasalumno.png Graphic file (type png)
 <use figuras/pantallasalumno.png>
-Package pdftex.def Info: figuras/pantallasalumno.png  used on input line 1796.
+Package pdftex.def Info: figuras/pantallasalumno.png  used on input line 1854.
 (pdftex.def)             Requested size: 211.68663pt x 148.48868pt.
 File: figuras/pantallasalumno.png Graphic file (type png)
 <use figuras/pantallasalumno.png>
-Package pdftex.def Info: figuras/pantallasalumno.png  used on input line 1803.
+Package pdftex.def Info: figuras/pantallasalumno.png  used on input line 1861.
 (pdftex.def)             Requested size: 211.68663pt x 148.78476pt.
 File: figuras/pantallasalumno.png Graphic file (type png)
 <use figuras/pantallasalumno.png>
-Package pdftex.def Info: figuras/pantallasalumno.png  used on input line 1812.
+Package pdftex.def Info: figuras/pantallasalumno.png  used on input line 1870.
 (pdftex.def)             Requested size: 211.68663pt x 118.45216pt.
 File: figuras/pantallasalumno.png Graphic file (type png)
 <use figuras/pantallasalumno.png>
-Package pdftex.def Info: figuras/pantallasalumno.png  used on input line 1819.
+Package pdftex.def Info: figuras/pantallasalumno.png  used on input line 1877.
 (pdftex.def)             Requested size: 211.68663pt x 119.0278pt.
-LaTeX Info: Redefining \. on input line 1835.
-LaTeX Info: Redefining \% on input line 1835.
- [67 <./figuras/pantallasalumno.png>]
-<figuras/panel_principal.jpg, id=1571, 780.9175pt x 1606.0pt>
+LaTeX Info: Redefining \. on input line 1893.
+LaTeX Info: Redefining \% on input line 1893.
+ [69 <./figuras/pantallasalumno.png>]
+<figuras/panel_principal.jpg, id=1591, 780.9175pt x 1606.0pt>
 File: figuras/panel_principal.jpg Graphic file (type jpg)
 <use figuras/panel_principal.jpg>
-Package pdftex.def Info: figuras/panel_principal.jpg  used on input line 1860.
+Package pdftex.def Info: figuras/panel_principal.jpg  used on input line 1918.
 (pdftex.def)             Requested size: 81.9213pt x 156.49014pt.
-<figuras/panel_cuestionarios.jpg, id=1573, 841.1425pt x 1604.99625pt>
+<figuras/panel_cuestionarios.jpg, id=1593, 841.1425pt x 1604.99625pt>
 File: figuras/panel_cuestionarios.jpg Graphic file (type jpg)
 <use figuras/panel_cuestionarios.jpg>
-Package pdftex.def Info: figuras/panel_cuestionarios.jpg  used on input line 18
-67.
+Package pdftex.def Info: figuras/panel_cuestionarios.jpg  used on input line 19
+25.
 (pdftex.def)             Requested size: 88.7782pt x 156.49014pt.
-<figuras/panel_editor.jpg, id=1575, 843.15pt x 1606.0pt>
+<figuras/panel_editor.jpg, id=1595, 843.15pt x 1606.0pt>
 File: figuras/panel_editor.jpg Graphic file (type jpg)
 <use figuras/panel_editor.jpg>
-Package pdftex.def Info: figuras/panel_editor.jpg  used on input line 1874.
+Package pdftex.def Info: figuras/panel_editor.jpg  used on input line 1932.
 (pdftex.def)             Requested size: 88.93861pt x 156.49014pt.
-<figuras/panel_revision.jpg, id=1577, 542.025pt x 1368.11125pt>
+<figuras/panel_revision.jpg, id=1597, 542.025pt x 1368.11125pt>
 File: figuras/panel_revision.jpg Graphic file (type jpg)
 <use figuras/panel_revision.jpg>
-Package pdftex.def Info: figuras/panel_revision.jpg  used on input line 1881.
+Package pdftex.def Info: figuras/panel_revision.jpg  used on input line 1939.
 (pdftex.def)             Requested size: 65.85898pt x 156.49014pt.
-<figuras/panel_contactos_tutor.jpg, id=1579, 845.1575pt x 1606.0pt>
+<figuras/panel_contactos_tutor.jpg, id=1599, 845.1575pt x 1606.0pt>
 File: figuras/panel_contactos_tutor.jpg Graphic file (type jpg)
 <use figuras/panel_contactos_tutor.jpg>
 Package pdftex.def Info: figuras/panel_contactos_tutor.jpg  used on input line 
-1888.
+1946.
 (pdftex.def)             Requested size: 89.26643pt x 156.49014pt.
-LaTeX Info: Redefining \. on input line 1895.
-LaTeX Info: Redefining \% on input line 1895.
+LaTeX Info: Redefining \. on input line 1953.
+LaTeX Info: Redefining \% on input line 1953.
 
-[68]
-LaTeX Info: Redefining \. on input line 2038.
-LaTeX Info: Redefining \% on input line 2038.
- [69 <./figuras/panel_principal.jpg> <./figuras/panel_cuestionarios.jpg> <./fig
+[70]
+LaTeX Info: Redefining \. on input line 2096.
+LaTeX Info: Redefining \% on input line 2096.
+ [71 <./figuras/panel_principal.jpg> <./figuras/panel_cuestionarios.jpg> <./fig
 uras/panel_editor.jpg> <./figuras/panel_revision.jpg> <./figuras/panel_contacto
 s_tutor.jpg>]
-<figuras/onx_bienvenida.pdf, id=1596, 181.81325pt x 275.13591pt>
+<figuras/onx_bienvenida.pdf, id=1616, 181.81325pt x 275.13591pt>
 File: figuras/onx_bienvenida.pdf Graphic file (type pdf)
 <use figuras/onx_bienvenida.pdf>
-Package pdftex.def Info: figuras/onx_bienvenida.pdf  used on input line 2059.
+Package pdftex.def Info: figuras/onx_bienvenida.pdf  used on input line 2117.
 (pdftex.def)             Requested size: 150.41945pt x 227.62204pt.
-LaTeX Info: Redefining \. on input line 2063.
-LaTeX Info: Redefining \% on input line 2063.
- [70]
-<figuras/onx_estado.pdf, id=1603, 181.81325pt x 275.13591pt>
+LaTeX Info: Redefining \. on input line 2121.
+LaTeX Info: Redefining \% on input line 2121.
+ [72]
+<figuras/onx_estado.pdf, id=1624, 181.81325pt x 275.13591pt>
 File: figuras/onx_estado.pdf Graphic file (type pdf)
 <use figuras/onx_estado.pdf>
-Package pdftex.def Info: figuras/onx_estado.pdf  used on input line 2071.
+Package pdftex.def Info: figuras/onx_estado.pdf  used on input line 2129.
 (pdftex.def)             Requested size: 150.41945pt x 227.62204pt.
-LaTeX Info: Redefining \. on input line 2079.
-LaTeX Info: Redefining \% on input line 2079.
- [71 <./figuras/onx_bienvenida.pdf> <./figuras/onx_estado.pdf>]
-<figuras/onx_examen_espera.pdf, id=1627, 181.81325pt x 275.13591pt>
+LaTeX Info: Redefining \. on input line 2137.
+LaTeX Info: Redefining \% on input line 2137.
+ [73 <./figuras/onx_bienvenida.pdf> <./figuras/onx_estado.pdf>]
+<figuras/onx_examen_espera.pdf, id=1648, 181.81325pt x 275.13591pt>
 File: figuras/onx_examen_espera.pdf Graphic file (type pdf)
 <use figuras/onx_examen_espera.pdf>
-Package pdftex.def Info: figuras/onx_examen_espera.pdf  used on input line 2086
+Package pdftex.def Info: figuras/onx_examen_espera.pdf  used on input line 2144
 .
 (pdftex.def)             Requested size: 132.30666pt x 200.21779pt.
-<figuras/onx_examen_curso.pdf, id=1628, 181.81325pt x 275.13591pt>
+<figuras/onx_examen_curso.pdf, id=1649, 181.81325pt x 275.13591pt>
 File: figuras/onx_examen_curso.pdf Graphic file (type pdf)
 <use figuras/onx_examen_curso.pdf>
-Package pdftex.def Info: figuras/onx_examen_curso.pdf  used on input line 2092.
+Package pdftex.def Info: figuras/onx_examen_curso.pdf  used on input line 2150.
 
 (pdftex.def)             Requested size: 132.30666pt x 200.21779pt.
-<figuras/onx_examen_finalizado.pdf, id=1629, 181.81325pt x 275.13591pt>
+<figuras/onx_examen_finalizado.pdf, id=1650, 181.81325pt x 275.13591pt>
 File: figuras/onx_examen_finalizado.pdf Graphic file (type pdf)
 <use figuras/onx_examen_finalizado.pdf>
 Package pdftex.def Info: figuras/onx_examen_finalizado.pdf  used on input line 
-2098.
+2156.
 (pdftex.def)             Requested size: 132.30666pt x 200.21779pt.
-<figuras/onx_config_formulario.pdf, id=1631, 181.81325pt x 275.13591pt>
+<figuras/onx_config_formulario.pdf, id=1652, 181.81325pt x 275.13591pt>
 File: figuras/onx_config_formulario.pdf Graphic file (type pdf)
 <use figuras/onx_config_formulario.pdf>
 Package pdftex.def Info: figuras/onx_config_formulario.pdf  used on input line 
-2115.
+2173.
 (pdftex.def)             Requested size: 132.30666pt x 200.21779pt.
-<figuras/onx_config_teclado.pdf, id=1632, 181.81325pt x 275.13591pt>
+<figuras/onx_config_teclado.pdf, id=1653, 181.81325pt x 275.13591pt>
 File: figuras/onx_config_teclado.pdf Graphic file (type pdf)
 <use figuras/onx_config_teclado.pdf>
-Package pdftex.def Info: figuras/onx_config_teclado.pdf  used on input line 212
-1.
+Package pdftex.def Info: figuras/onx_config_teclado.pdf  used on input line 217
+9.
 (pdftex.def)             Requested size: 132.30666pt x 200.21779pt.
-LaTeX Info: Redefining \. on input line 2188.
-LaTeX Info: Redefining \% on input line 2188.
- [72 <./figuras/onx_examen_espera.pdf> <./figuras/onx_examen_curso.pdf> <./figu
+LaTeX Info: Redefining \. on input line 2246.
+LaTeX Info: Redefining \% on input line 2246.
+ [74 <./figuras/onx_examen_espera.pdf> <./figuras/onx_examen_curso.pdf> <./figu
 ras/onx_examen_finalizado.pdf> <./figuras/onx_config_formulario.pdf> <./figuras
 /onx_config_teclado.pdf>]
-LaTeX Info: Redefining \. on input line 2227.
-LaTeX Info: Redefining \% on input line 2227.
- [73]
-LaTeX Info: Redefining \. on input line 2265.
-LaTeX Info: Redefining \% on input line 2265.
- [74]
-Underfull \hbox (badness 2556) in paragraph at lines 2275--2275
+LaTeX Info: Redefining \. on input line 2285.
+LaTeX Info: Redefining \% on input line 2285.
+ [75]
+LaTeX Info: Redefining \. on input line 2323.
+LaTeX Info: Redefining \% on input line 2323.
+ [76]
+Underfull \hbox (badness 2556) in paragraph at lines 2333--2333
 []|\T1/cmbr/bx/n/10.95 Uso al
  []
 
 
-Overfull \hbox (1.84859pt too wide) in paragraph at lines 2275--2275
+Overfull \hbox (1.84859pt too wide) in paragraph at lines 2333--2333
 []|\T1/cmbr/bx/n/10.95 Disponibilidad| 
  []
 
 
-Overfull \hbox (0.82254pt too wide) in paragraph at lines 2273--2284
+Overfull \hbox (0.82254pt too wide) in paragraph at lines 2331--2342
  [][] 
  []
 
-LaTeX Info: Redefining \. on input line 2314.
-LaTeX Info: Redefining \% on input line 2314.
-[75]
-<figuras/tpymt.png, id=1719, 816.04875pt x 356.0803pt>
+LaTeX Info: Redefining \. on input line 2372.
+LaTeX Info: Redefining \% on input line 2372.
+[77]
+<figuras/tpymt.png, id=1739, 816.04875pt x 356.0803pt>
 File: figuras/tpymt.png Graphic file (type png)
 <use figuras/tpymt.png>
-Package pdftex.def Info: figuras/tpymt.png  used on input line 2344.
+Package pdftex.def Info: figuras/tpymt.png  used on input line 2402.
 (pdftex.def)             Requested size: 149.94441pt x 101.66599pt.
 File: figuras/tpymt.png Graphic file (type png)
 <use figuras/tpymt.png>
-Package pdftex.def Info: figuras/tpymt.png  used on input line 2351.
+Package pdftex.def Info: figuras/tpymt.png  used on input line 2409.
 (pdftex.def)             Requested size: 176.4044pt x 98.0535pt.
 LaTeX Font Info:    Font shape `T1/cmbr/b/it' in size <12> not available
-(Font)              Font shape `T1/cmbr/bx/n' tried instead on input line 2359.
+(Font)              Font shape `T1/cmbr/bx/n' tried instead on input line 2417.
 
-LaTeX Info: Redefining \. on input line 2369.
-LaTeX Info: Redefining \% on input line 2369.
- [76 <./figuras/tpymt.png>]
-LaTeX Info: Redefining \. on input line 2413.
-LaTeX Info: Redefining \% on input line 2413.
- [77]
-<figuras/esquemacapturador.png, id=1736, 1729.96312pt x 899.61093pt>
+LaTeX Info: Redefining \. on input line 2427.
+LaTeX Info: Redefining \% on input line 2427.
+ [78 <./figuras/tpymt.png>]
+LaTeX Info: Redefining \. on input line 2471.
+LaTeX Info: Redefining \% on input line 2471.
+ [79]
+<figuras/esquemacapturador.png, id=1757, 1729.96312pt x 899.61093pt>
 File: figuras/esquemacapturador.png Graphic file (type png)
 <use figuras/esquemacapturador.png>
-Package pdftex.def Info: figuras/esquemacapturador.png  used on input line 2425
+Package pdftex.def Info: figuras/esquemacapturador.png  used on input line 2483
 .
 (pdftex.def)             Requested size: 396.91327pt x 206.39825pt.
-<figuras/esquemacapturadorsimple.png, id=1738, 1254.93843pt x 454.69875pt>
+<figuras/esquemacapturadorsimple.png, id=1759, 1254.93843pt x 454.69875pt>
 File: figuras/esquemacapturadorsimple.png Graphic file (type png)
 <use figuras/esquemacapturadorsimple.png>
 Package pdftex.def Info: figuras/esquemacapturadorsimple.png  used on input lin
-e 2436.
+e 2494.
 (pdftex.def)             Requested size: 396.91327pt x 143.81366pt.
-LaTeX Info: Redefining \. on input line 2440.
-LaTeX Info: Redefining \% on input line 2440.
- [78 <./figuras/esquemacapturador.png>]
-<figuras/esquemareceptor.png, id=1745, 1138.2525pt x 271.0125pt>
+LaTeX Info: Redefining \. on input line 2498.
+LaTeX Info: Redefining \% on input line 2498.
+ [80 <./figuras/esquemacapturador.png>]
+<figuras/esquemareceptor.png, id=1765, 1138.2525pt x 271.0125pt>
 File: figuras/esquemareceptor.png Graphic file (type png)
 <use figuras/esquemareceptor.png>
-Package pdftex.def Info: figuras/esquemareceptor.png  used on input line 2447.
+Package pdftex.def Info: figuras/esquemareceptor.png  used on input line 2505.
 (pdftex.def)             Requested size: 396.91327pt x 94.50429pt.
-LaTeX Info: Redefining \. on input line 2468.
-LaTeX Info: Redefining \% on input line 2468.
+LaTeX Info: Redefining \. on input line 2526.
+LaTeX Info: Redefining \% on input line 2526.
 
-[79 <./figuras/esquemacapturadorsimple.png> <./figuras/esquemareceptor.png>]
-<figuras/layoutcapturador.jpg, id=1751, 346.29375pt x 647.41875pt>
+[81 <./figuras/esquemacapturadorsimple.png> <./figuras/esquemareceptor.png>]
+<figuras/layoutcapturador.jpg, id=1771, 346.29375pt x 647.41875pt>
 File: figuras/layoutcapturador.jpg Graphic file (type jpg)
 <use figuras/layoutcapturador.jpg>
-Package pdftex.def Info: figuras/layoutcapturador.jpg  used on input line 2481.
+Package pdftex.def Info: figuras/layoutcapturador.jpg  used on input line 2539.
 
 (pdftex.def)             Requested size: 167.408pt x 312.9803pt.
-<figuras/layoutservidor.jpg, id=1752, 352.31625pt x 642.4pt>
+<figuras/layoutservidor.jpg, id=1772, 352.31625pt x 642.4pt>
 File: figuras/layoutservidor.jpg Graphic file (type jpg)
 <use figuras/layoutservidor.jpg>
-Package pdftex.def Info: figuras/layoutservidor.jpg  used on input line 2485.
+Package pdftex.def Info: figuras/layoutservidor.jpg  used on input line 2543.
 (pdftex.def)             Requested size: 171.65268pt x 312.9803pt.
-LaTeX Info: Redefining \. on input line 2496.
-LaTeX Info: Redefining \% on input line 2496.
+LaTeX Info: Redefining \. on input line 2554.
+LaTeX Info: Redefining \% on input line 2554.
 
-[80 <./figuras/layoutcapturador.jpg> <./figuras/layoutservidor.jpg>]
-<figuras/carcasa_captura.jpg, id=1759, 895.345pt x 718.685pt>
+[82 <./figuras/layoutcapturador.jpg> <./figuras/layoutservidor.jpg>]
+<figuras/carcasa_captura.jpg, id=1779, 895.345pt x 718.685pt>
 File: figuras/carcasa_captura.jpg Graphic file (type jpg)
 <use figuras/carcasa_captura.jpg>
-Package pdftex.def Info: figuras/carcasa_captura.jpg  used on input line 2513.
+Package pdftex.def Info: figuras/carcasa_captura.jpg  used on input line 2571.
 (pdftex.def)             Requested size: 176.4044pt x 141.59604pt.
-<figuras/carcasa_onx.jpg, id=1760, 976.64874pt x 652.4375pt>
+<figuras/carcasa_onx.jpg, id=1780, 976.64874pt x 652.4375pt>
 File: figuras/carcasa_onx.jpg Graphic file (type jpg)
 <use figuras/carcasa_onx.jpg>
-Package pdftex.def Info: figuras/carcasa_onx.jpg  used on input line 2520.
+Package pdftex.def Info: figuras/carcasa_onx.jpg  used on input line 2578.
 (pdftex.def)             Requested size: 246.96886pt x 164.98058pt.
-LaTeX Info: Redefining \. on input line 2537.
-LaTeX Info: Redefining \% on input line 2537.
- [81 <./figuras/carcasa_captura.jpg> <./figuras/carcasa_onx.jpg>]
+LaTeX Info: Redefining \. on input line 2595.
+LaTeX Info: Redefining \% on input line 2595.
+ [83 <./figuras/carcasa_captura.jpg> <./figuras/carcasa_onx.jpg>]
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <7> on input line 2543.
+(Font)              <7> on input line 2601.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <5> on input line 2543.
+(Font)              <5> on input line 2601.
 LaTeX Font Info:    Font shape `T1/cmbr/b/n' in size <10> not available
-(Font)              Font shape `T1/cmbr/bx/n' tried instead on input line 2545.
+(Font)              Font shape `T1/cmbr/bx/n' tried instead on input line 2603.
 
 
-Overfull \hbox (3.22765pt too wide) in paragraph at lines 2543--2572
+Overfull \hbox (3.22765pt too wide) in paragraph at lines 2601--2630
  [][] 
  []
 
 )
 LaTeX Info: Redefining \. on input line 278.
 LaTeX Info: Redefining \% on input line 278.
- [82]
+ [84]
 LaTeX Info: Redefining \. on input line 278.
 LaTeX Info: Redefining \% on input line 278.
- [83]
+ [85]
 \openout2 = `capitulos/capitulo4.aux'.
 
  (capitulos/capitulo4.tex
 Cap\'{\i }tulo 4.
-[84
+[86
 
 
 
@@ -2315,10 +2333,10 @@ Cap\'{\i }tulo 4.
 ]
 LaTeX Info: Redefining \. on input line 84.
 LaTeX Info: Redefining \% on input line 84.
- [85])
+ [87])
 LaTeX Info: Redefining \. on input line 279.
 LaTeX Info: Redefining \% on input line 279.
- [86]
+ [88]
 \openout2 = `capitulos/capitulo5.aux'.
 
 
@@ -2327,7 +2345,7 @@ No file capitulos/capitulo5.tex.
 Package biblatex Warning: No driver for 'standard'.
 (biblatex)                Using fallback driver on input line 303.
 
-[87
+[89
 
 
 
@@ -2337,7 +2355,7 @@ Package biblatex Warning: No driver for 'standard'.
 ]
 LaTeX Info: Redefining \. on input line 307.
 LaTeX Info: Redefining \% on input line 307.
- [88] (informe.aux
+ [90] (informe.aux
 LaTeX Info: Redefining \sptext on input line 12.
 LaTeX Info: Redefining \. on input line 12.
 LaTeX Info: Redefining \% on input line 12.
@@ -2352,53 +2370,56 @@ L3 programming layer <2020/03/25>
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
 Package rerunfilecheck Info: File `informe.out' has not changed.
-(rerunfilecheck)             Checksum: CE876A71BC348574E4036884BA553856;12136.
+(rerunfilecheck)             Checksum: 89A7BB509FA0459F28AB1043CA644802;12136.
 Package logreq Info: Writing requests to 'informe.run.xml'.
 \openout1 = `informe.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 43826 strings out of 467871
- 966153 string characters out of 5418377
- 1772415 words of memory out of 5000000
- 71784 multiletter control sequences out of 15000+600000
- 650390 words of font info for 83 fonts, out of 8000000 for 9000
+ 43846 strings out of 467871
+ 966445 string characters out of 5418377
+ 1772520 words of memory out of 5000000
+ 71799 multiletter control sequences out of 15000+600000
+ 651482 words of font info for 85 fonts, out of 8000000 for 9000
  1142 hyphenation exceptions out of 8191
- 103i,20n,108p,1186b,2954s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 103i,20n,108p,1748b,2954s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\facuf\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi600\
 ebbx10.pk> <C:\Users\facuf\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright
 /dpi657\ebtl10.pk> <C:\Users\facuf\AppData\Local\MiKTeX\fonts/pk/ljfour/public/
 cmbright/dpi600\ebmo9.pk> <C:\Users\facuf\AppData\Local\MiKTeX\fonts/pk/ljfour/
 public/cmbright/dpi600\ebmr9.pk> <C:\Users\facuf\AppData\Local\MiKTeX\fonts/pk/
-ljfour/public/cmbright/dpi657\tbmr10.pk> <C:\Users\facuf\AppData\Local\MiKTeX\f
-onts/pk/ljfour/public/cmbright/dpi600\cmbr8.pk> <C:\Users\facuf\AppData\Local\M
-iKTeX\fonts/pk/ljfour/public/cmbright/dpi657\cmbrsy10.pk> <C:\Users\facuf\AppDa
-ta\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi600\cmbrsy8.pk> <C:\Users\fa
-cuf\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi450\cmbrsy8.pk> <C:
-\Users\facuf\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi600\cmbrmi
-8.pk> <C:\Users\facuf\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi6
-57\cmbr10.pk> <C:\Users\facuf\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbri
-ght/dpi657\cmbrmi10.pk> <C:\Users\facuf\AppData\Local\MiKTeX\fonts/pk/ljfour/pu
-blic/cmbright/dpi720\ebbx10.pk> <C:\Users\facuf\AppData\Local\MiKTeX\fonts/pk/l
-jfour/public/cmbright/dpi600\ebmo10.pk> <C:\Users\facuf\AppData\Local\MiKTeX\fo
-nts/pk/ljfour/public/cmbright/dpi600\ebmr10.pk> <C:\Users\facuf\AppData\Local\M
-iKTeX\fonts/pk/ljfour/public/cmbright/dpi864\ebbx10.pk> <C:\Users\facuf\AppData
-\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi1244\ebbx10.pk> <C:\Users\facu
-f\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi657\ebmo10.pk> <C:\Us
-ers\facuf\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi657\ebbx10.pk
-> <C:\Users\facuf\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi720\e
-bmo17.pk> <C:\Users\facuf\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/
-dpi657\ebmr10.pk> <C:\Users\facuf\AppData\Local\MiKTeX\fonts/pk/ljfour/public/c
-mbright/dpi720\ebmo10.pk> <C:\Users\facuf\AppData\Local\MiKTeX\fonts/pk/ljfour/
-public/cmbright/dpi720\ebmr10.pk> <C:\Users\facuf\AppData\Local\MiKTeX\fonts/pk
-/ljfour/public/cmbright/dpi1037\ebbx10.pk> <C:\Users\facuf\AppData\Local\MiKTeX
-\fonts/pk/ljfour/public/cmbright/dpi1493\ebbx10.pk> <C:\Users\facuf\AppData\Loc
-al\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi864\ebmr10.pk> <C:\Users\facuf\App
-Data\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi720\ebmr17.pk><C:/Users/fa
-cuf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb>
-Output written on informe.pdf (95 pages, 17643340 bytes).
+ljfour/public/cmbright/dpi657\tbbx10.pk> <C:\Users\facuf\AppData\Local\MiKTeX\f
+onts/pk/ljfour/public/cmbright/dpi657\tbmr10.pk> <C:\Users\facuf\AppData\Local\
+MiKTeX\fonts/pk/ljfour/public/cmbright/dpi450\ebsr8.pk> <C:\Users\facuf\AppData
+\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi600\cmbr8.pk> <C:\Users\facuf\
+AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi657\cmbrsy10.pk> <C:\Us
+ers\facuf\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi600\cmbrsy8.p
+k> <C:\Users\facuf\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi450\
+cmbrsy8.pk> <C:\Users\facuf\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbrigh
+t/dpi600\cmbrmi8.pk> <C:\Users\facuf\AppData\Local\MiKTeX\fonts/pk/ljfour/publi
+c/cmbright/dpi657\cmbr10.pk> <C:\Users\facuf\AppData\Local\MiKTeX\fonts/pk/ljfo
+ur/public/cmbright/dpi657\cmbrmi10.pk> <C:\Users\facuf\AppData\Local\MiKTeX\fon
+ts/pk/ljfour/public/cmbright/dpi720\ebbx10.pk> <C:\Users\facuf\AppData\Local\Mi
+KTeX\fonts/pk/ljfour/public/cmbright/dpi600\ebmo10.pk> <C:\Users\facuf\AppData\
+Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi600\ebmr10.pk> <C:\Users\facuf\
+AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi864\ebbx10.pk> <C:\User
+s\facuf\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi1244\ebbx10.pk>
+ <C:\Users\facuf\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi657\eb
+mo10.pk> <C:\Users\facuf\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/d
+pi657\ebbx10.pk> <C:\Users\facuf\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cm
+bright/dpi720\ebmo17.pk> <C:\Users\facuf\AppData\Local\MiKTeX\fonts/pk/ljfour/p
+ublic/cmbright/dpi657\ebmr10.pk> <C:\Users\facuf\AppData\Local\MiKTeX\fonts/pk/
+ljfour/public/cmbright/dpi720\ebmo10.pk> <C:\Users\facuf\AppData\Local\MiKTeX\f
+onts/pk/ljfour/public/cmbright/dpi720\ebmr10.pk> <C:\Users\facuf\AppData\Local\
+MiKTeX\fonts/pk/ljfour/public/cmbright/dpi1037\ebbx10.pk> <C:\Users\facuf\AppDa
+ta\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi1493\ebbx10.pk> <C:\Users\fa
+cuf\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi864\ebmr10.pk> <C:\
+Users\facuf\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi720\ebmr17.
+pk><C:/Users/facuf/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm
+/cmex10.pfb>
+Output written on informe.pdf (97 pages, 17662516 bytes).
 PDF statistics:
- 2835 PDF objects out of 2984 (max. 8388607)
- 330 named destinations out of 1000 (max. 500000)
+ 2886 PDF objects out of 2984 (max. 8388607)
+ 333 named destinations out of 1000 (max. 500000)
  1056 words of extra memory for PDF output out of 10000 (max. 10000000)
 

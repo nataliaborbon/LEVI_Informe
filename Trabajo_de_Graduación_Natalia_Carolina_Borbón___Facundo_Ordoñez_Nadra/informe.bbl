@@ -639,8 +639,8 @@
       \strng{authorfullhash}{eace3534eb86e51f9a1db37427425ce9}
       \strng{authorfullhashraw}{eace3534eb86e51f9a1db37427425ce9}
       \field{extraname}{1}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{HTML: Lenguaje de etiquetas de hipertexto}
@@ -666,8 +666,8 @@
       \strng{authorfullhash}{eace3534eb86e51f9a1db37427425ce9}
       \strng{authorfullhashraw}{eace3534eb86e51f9a1db37427425ce9}
       \field{extraname}{2}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{CSS}
@@ -912,8 +912,8 @@
       \strng{authorfullhash}{8b36e9207c24c76e6719268e49201d94}
       \strng{authorfullhashraw}{8b36e9207c24c76e6719268e49201d94}
       \field{extraname}{1}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Página oficial de TensorFlow}
@@ -938,8 +938,8 @@
       \strng{authornamehash}{7fee7bb66f4294c3e32783efa7d9bafc}
       \strng{authorfullhash}{7fee7bb66f4294c3e32783efa7d9bafc}
       \strng{authorfullhashraw}{7fee7bb66f4294c3e32783efa7d9bafc}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Página oficial de Keras}
@@ -1132,8 +1132,8 @@
       \strng{authornamehash}{95c247e295fc9db51489e61efe9c8a4f}
       \strng{authorfullhash}{95c247e295fc9db51489e61efe9c8a4f}
       \strng{authorfullhashraw}{95c247e295fc9db51489e61efe9c8a4f}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{OV2640 Datasheet}
@@ -1158,8 +1158,8 @@
       \strng{authornamehash}{64673ad3412fd3688e8c87de4c3c634c}
       \strng{authorfullhash}{64673ad3412fd3688e8c87de4c3c634c}
       \strng{authorfullhashraw}{64673ad3412fd3688e8c87de4c3c634c}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{ONX3248G035}
@@ -1184,8 +1184,8 @@
       \strng{authornamehash}{65a728f8e9eea8cc3a0be0bee98acd2f}
       \strng{authorfullhash}{65a728f8e9eea8cc3a0be0bee98acd2f}
       \strng{authorfullhashraw}{65a728f8e9eea8cc3a0be0bee98acd2f}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Datasheet TP4056}
@@ -1210,8 +1210,8 @@
       \strng{authornamehash}{d79849a03f24eac42ab494242d8550ff}
       \strng{authorfullhash}{d79849a03f24eac42ab494242d8550ff}
       \strng{authorfullhashraw}{d79849a03f24eac42ab494242d8550ff}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{title}{Datasheet MT3608}
