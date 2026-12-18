@@ -1,0 +1,90 @@
+% Arquitectura del sistema (redibujo vectorial de figuras/diagramadebloques.png)
+% Compilar: pdflatex arquitectura_sistema.tex
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{mathpazo}
+\usepackage[scaled=0.92]{helvet}
+\usetikzlibrary{arrows.meta,calc}
+
+\definecolor{navy}{RGB}{31,78,120}
+\definecolor{navyd}{RGB}{32,54,75}
+\definecolor{card}{RGB}{231,238,246}
+\definecolor{cardb}{RGB}{176,192,212}
+\definecolor{rojo}{RGB}{212,37,42}
+\definecolor{gris}{RGB}{74,85,99}
+\definecolor{pant}{RGB}{226,234,244}
+
+% Coordenadas en píxeles del original (779 x 402), eje y hacia abajo
+\tikzset{x=0.025cm, y=-0.025cm}
+
+\newcommand{\ftit}{\fontsize{9.5}{11}\selectfont\bfseries}
+\newcommand{\fdes}{\fontsize{7}{8.4}\selectfont}
+\newcommand{\fhdr}{\sffamily\fontsize{11}{13}\selectfont\bfseries}
+
+% \tarjeta{x0}{y0}{x1}{y1}{título}{descripción}
+\newcommand{\tarjeta}[6]{%
+  \draw[cardb, fill=card, line width=0.5pt, rounded corners=2.5pt] (#1,#2) rectangle (#3,#4);
+  \node[align=center, inner sep=0pt, font=\fdes, text width={(#3-#1)*0.025cm-6pt}]
+    at ({(#1+#3)/2},{(#2+#4)/2}) {{\ftit #5}\\[1pt] #6};
+}
+
+% \modulo{x0}{y0}{x1}{y1}{y fin encabezado}{título}
+\newcommand{\modulo}[6]{%
+  \fill[white, rounded corners=5pt] (#1,#2) rectangle (#3,#4);
+  \begin{scope}
+    \clip[rounded corners=5pt] (#1,#2) rectangle (#3,#4);
+    \fill[navy] (#1,#2) rectangle (#3,#5);
+  \end{scope}
+  \draw[navyd, line width=1.1pt, rounded corners=5pt] (#1,#2) rectangle (#3,#4);
+  \node[text=white] at ({(#1+#3)/2},{(#2+#5)/2}) {\fhdr #6};
+}
+
+\begin{document}
+\begin{tikzpicture}
+
+% Red Wi-Fi local
+\draw[gris, line width=0.9pt, dash pattern=on 4pt off 3pt, rounded corners=9pt] (8,6) rectangle (771,394);
+\node[anchor=west, text=navyd] at (16,21) {\sffamily\fontsize{9}{11}\selectfont\bfseries Red Wi-Fi local};
+
+% Video en vivo (captura -> alumno)
+\draw[rojo, line width=2.6pt, -{Triangle[length=8pt, width=11pt]}, rounded corners=1pt]
+  (217,110) -- (217,20) -- (630,20) -- (630,73);
+\node[text=rojo, anchor=west] at (512,33) {\ftit Video en vivo};
+
+% Módulo de captura
+\modulo{33}{110}{240}{310}{150}{Módulo de captura}
+\node at (136.5,168) {\fdes\itshape Montado sobre una gorra};
+\tarjeta{48}{182}{225}{218}{Cámara}{Captura el movimiento ocular}
+\tarjeta{48}{223}{225}{259}{LED infrarrojo}{Mantiene uniforme la iluminación}
+\tarjeta{48}{264}{225}{300}{Video en vivo}{Se transmite por Wi-Fi}
+
+% Módulo central
+\modulo{267}{42}{497}{380}{84}{Módulo central}
+\tarjeta{284}{91}{480}{138}{Punto de acceso Wi-Fi}{Interconecta los dispositivos}
+\tarjeta{284}{145}{480}{200}{Servidor}{Recibe peticiones y transmite\\respuestas}
+\tarjeta{284}{207}{480}{261}{Backend}{- Aplica la lógica de negocio\\- Tiene control sobre la base de datos}
+\tarjeta{284}{268}{480}{318}{Base de datos}{Almacena información de usuarios,\\cuestionarios y sus respuestas}
+\tarjeta{284}{323}{480}{372}{Pantalla táctil}{Ejecuta interfaz visual\\complementaria}
+
+% Dispositivo del alumno (monitor)
+\fill[navyd] (612,168) -- (632,168) -- (636,186) -- (608,186) -- cycle;
+\fill[navyd, rounded corners=1.5pt] (596,184) rectangle (648,191);
+\draw[navyd, fill=white, line width=1.8pt, rounded corners=4pt] (556,72) rectangle (690,168);
+\fill[pant] (566,82) rectangle (680,158);
+\node[align=center, font=\fdes] at (623,120) {Navegador +\\ Detector};
+\node at (623,203) {\ftit Dispositivo del alumno};
+
+% Dispositivo del profesor/tutor/invitado (celular)
+\draw[navyd, fill=white, line width=1.8pt, rounded corners=7pt] (598,247) rectangle (666,346);
+\fill[pant] (605,262) rectangle (659,332);
+\draw[navyd, line width=1.2pt, line cap=round] (624,255) -- (640,255);
+\node at (632,297) {\fdes Navegador};
+\node[align=center, font=\ftit] at (632,367) {Dispositivo del\\ profesor/tutor/invitado};
+
+% Comunicación con el módulo central
+\draw[navy, line width=2.4pt, {Triangle[length=8pt, width=10pt]}-{Triangle[length=8pt, width=10pt]}] (500,121) -- (553,121);
+\draw[navy, line width=2.4pt, {Triangle[length=8pt, width=10pt]}-{Triangle[length=8pt, width=10pt]}] (500,288) -- (595,288);
+
+\end{tikzpicture}
+\end{document}

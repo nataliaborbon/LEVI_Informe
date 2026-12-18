@@ -1,0 +1,44 @@
+% Tabla de costos (copia de tab:costo_total, capítulo 3) con bordes celestes
+% Compilar: pdflatex tabla_costos.tex
+\documentclass[border=4pt]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{cmbright}
+\usepackage{array}
+\usepackage[table]{xcolor}
+\definecolor{celeste}{RGB}{41,160,220}
+\arrayrulecolor{celeste}
+\setlength{\arrayrulewidth}{0.8pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{document}
+\small
+\begin{tabular}{|>{\raggedright\arraybackslash}p{4.4cm}|c|c|c|c|}
+    \hline
+    \textbf{Componente} & \textbf{Cantidad} & \textbf{Precio unitario} & \textbf{Subtotal} & \textbf{\% del total} \\
+    \hline
+    Placa \emph{ONX3248G035} & 1 & USD 22,5 & USD 22,5 & 25,2 \% \\
+    \hline
+    \emph{ESP32-CAM} & 1 & USD 12 & USD 12 & 13,4 \% \\
+    \hline
+    Tarjeta microSD de 16 GB & 1 & \$12.000 & \$12.000 & 8,7 \% \\
+    \hline
+    Módulo de carga \emph{TP4056} & 1 & \$2.000 & \$2.000 & 1,5 \% \\
+    \hline
+    Módulo elevador \emph{MT3608} & 1 & \$3.000 & \$3.000 & 2,2 \% \\
+    \hline
+    Batería de litio 18650 de 3000 mAh & 2 & \$15.000 & \$30.000 & 21,8 \% \\
+    \hline
+    Portabaterías & 2 & \$2.500 & \$5.000 & 3,6 \% \\
+    \hline
+    Interruptor & 2 & \$2.000 & \$4.000 & 2,9 \% \\
+    \hline
+    PCB del módulo de captura & 1 & \$8.500 & \$8.500 & 6,2 \% \\
+    \hline
+    Componentes menores (resistencias, capacitores, borneras, LEDs y zócalos) & -- & \$5.000 & \$5.000 & 3,6 \% \\
+    \hline
+    Impresión 3D & 2 & \$7.500 & \$15.000 & 10,9 \% \\
+    \hline
+    \textbf{Total aproximado} & & & \textbf{\$137.630 (USD 89)} & \textbf{100 \%} \\
+    \hline
+\end{tabular}
+\end{document}
