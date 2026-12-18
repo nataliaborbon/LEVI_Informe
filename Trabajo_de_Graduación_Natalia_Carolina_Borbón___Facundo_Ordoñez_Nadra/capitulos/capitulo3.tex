@@ -291,9 +291,17 @@ Los requisitos técnicos traducen las funciones anteriores en condiciones concre
 
 \item Tiempo real: la detección debe responder con la rapidez suficiente para una interacción fluida. Por este motivo, la cámara tiene que ofrecer una tasa de fotogramas por segundo (FPS) adecuada.
 
+\keyword{OBSERVACIÓN VOLENTINI 9: "Esto no es un requisito, es una expresión de deseo. Un requisito debería formular un FPS minimo en concreto."}
+
+\keyword{CORRECCIÓN: Tiempo real: el sistema debe capturar y procesar la detección ocular a una tasa mínima de 15 fotogramas por segundo (FPS). Este umbral permite una respuesta ágil y una interacción fluida con el usuario.}
+
 \item Robustez ante la iluminación: la detección no debe depender de las condiciones de luz del ambiente. Esta variable es incontrolable y cambia de manera constante.
 
 \item Captura de imagen: no se exige una cámara de alta resolución, ya que un exceso de datos puede saturar la memoria del microcontrolador. El campo de visión tampoco debe ser muy amplio, para evitar que estímulos ajenos a la pupila entorpezcan el análisis. Mediante el estudio empírico de imágenes con distintos ángulos, se determinó que la tarea requiere un ángulo de visión de entre 60 y 120 grados.
+
+\keyword{OBSERVACIÓN VOLENTINI 10: "Esto no es un requisito, es diseño. No debería estar en este punto sino en el capitulo que sigue."}
+
+\keyword{CORRECCIÓN: *Borrar la última oración y cambiar toda la subsección de la cámara por: Para seleccionar la cámara se definieron dos criterios principales. Por un lado, la resolución debía permitir trabajar con imágenes de 320x240 píxeles. Por otro lado, mediante el estudio empírico se determinó que la tarea requiere un campo de visión de entre 60° y 120°. Existían múltiples opciones, entre ellas la cámara incluida por defecto con el \emph{ESP32-CAM}, que ofrece una resolución de 2 megapíxeles y un ángulo de 68°. También se evaluaron alternativas como la \emph{OV3660} de 3 megapíxeles, de desempeño similar, y una variante de la \emph{OV2640} con conector \emph{flex} más largo para facilitar el montaje. Ambos modelos se comercializan en distintas longitudes y ángulos de visión (Fig. 3.22). Sin embargo, adquirir cualquiera de estas variantes implicaba un costo adicional que sus mínimas ventajas no compensaban. Por lo tanto, el modelo incluido por defecto resultó suficiente. Solo fue necesario retirar su filtro infrarrojo de fábrica para captar la luz del LED IR.}
 
 \item Recursos limitados: el sistema debe funcionar con microcontroladores de memoria y capacidad de procesamiento acotadas. Esta condición es coherente con la restricción de costo.
 
@@ -325,6 +333,10 @@ Las restricciones de diseño limitan la forma en que se construye el dispositivo
 El detector ocular es el componente central del sistema. Su función es determinar la dirección de la mirada del alumno a partir de la imagen de su ojo. Los métodos evaluados deben cumplir con dos condiciones fundamentales, que son la rapidez de respuesta y la precisión de la detección.
 
 En esta sección se describe la evolución del detector. Primero se presentan los métodos evaluados de procesamiento local, que se ejecutan en el propio microcontrolador (Fig. \ref{fig:procesamientolocal}). Luego se exponen los de procesamiento remoto, que corren en el dispositivo cliente (Fig. \ref{fig:procesamientoremoto}). Por último, se detalla la solución adoptada.
+
+\keyword{OBSERVACIÓN VOLENTINI 11: Esta sección necesita una introducción mas larga, explicando que se van a presentar las diferentes estrategias que se probaron para llegar a la solución definitiva.}
+
+\keyword{CORRECCIÓN: En esta sección se describe la evolución de detector y se presentan las diferentes estrategias evaluadas de manera experimental hasta arribar a la solución definitiva. El recorrido se organiza en dos grandes enfoques según el lugar donde se ejecuta el cómputo. En primer lugar, se abordan los métodos de procesamiento local, ejecutados directamente en el microcontrolador (Fig. \ref{fig:procesamientolocal}), donde se probaron detectores basados en umbrales de oscuridad y brillantez, así como redes neuronales propias desarrolladas con \emph{Edge Impulse} y \emph{TensorFlow Lite}. En segundo lugar, se exponen las alternativas de procesamiento remoto, llevadas a cabo en el dispositivo cliente (Fig. \ref{fig:procesamientoremoto}), divididas entre enfoques basados en coordenadas —mediante modelos prefabricados como \emph{MediaPipe} y \emph{WebGazer}, o detección geométrica de círculos con \emph{OpenCV} y transformada de Hough— y enfoques basados en patrón de mirada. Finalmente, se detalla la selección y el funcionamiento de \emph{Template Matching} como la estrategia adoptada de forma definitiva.}
 
 \begin{figure}[H]
     \centering
@@ -361,18 +373,19 @@ Aun con esta aceleración, lograr que un microcontrolador ejecute una red neuron
  
 A continuación se desarrollan los tres métodos evaluados.
 
+\keyword{OBSERVACIÓN VOLENTINI 12: "Creo que todo esto tiene que desaparecer de aca y incorporarse en las secciones a continuación"}
+
+\keyword{CORRECCIÓN: Que lo haga claudio jsjsj}
+
 
 \subsubsection{Umbral de oscuridad y brillantez}
 
 Este método de visión por computadora clásica consiste en capturar una imagen en escala de grises de forma continua para analizar sus patrones de oscuridad (intensidad lumínica) en tiempo real.
 
-Al tomar una imagen del ojo, el punto más oscuro suele ser la pupila (Figura \ref{fig:oscuridadpupila}). El resto del cuadro presenta porciones irregulares con tonos grises más claros. El algoritmo aprovecha este contraste extremo para localizar las coordenadas pupilares y, a partir de ellas, inferir la dirección de la mirada.
+\keyword{OBSERVACIÓN VOLENTINI 13: "La primera aproximación planteada fue..."}
 
-Para entender este método, conviene aclarar antes cómo el microcontrolador procesa una imagen. Al capturar un fotograma, el \emph{ESP32} lo almacena en un \emph{framebuffer}, es decir, un bloque de memoria reservado y estructurado como una matriz bidimensional. En formato de escala de grises, cada elemento de esta matriz contiene un número entero entre 0 y 255. Este valor representa la intensidad lumínica del píxel en esa posición espacial (un 0 equivale a oscuridad absoluta y 255 a saturación blanca).
-
-Con el fin de intensificar el contraste y eliminar posibles sombras indeseadas, el sistema incorpora un diodo emisor de luz infrarroja (LED IR) como fuente de iluminación complementaria. Debido a que su longitud de onda supera a la del espectro visible, esta radiación resulta imperceptible para el ojo humano, aunque los sensores fotográficos digitales sí logran captarla. Esta característica proporciona una iluminación constante que no encandila ni genera fatiga visual al usuario durante su funcionamiento.
-
-Cabe destacar que el sensor del \emph{ESP32-CAM} incluye de fábrica un filtro físico bloqueador de infrarrojos, por lo que fue necesario retirarlo manualmente. Tras este procedimiento, el LED IR se posicionó de forma adyacente a la lente de la cámara para asegurar una incidencia directa sobre la región ocular.
+\keyword{CORRECCION: La primera aproximación planteada fue un método de visión por computadora clásica, el cual consiste en capturar una imagen en escala de grises de forma continua para analizar sus patrones de oscuridad (intensidad lumínica) en tiempo real.}
+Al tomar una imagen del ojo, el punto más oscuro suele ser la pupila (Figura \ref{fig:oscuridadpupila}). El resto del cuadro presenta porciones irregulares con tonos grises más claros. El algoritmo aprovecha este contraste extremo para localizar las coordenadas pupilares y, a partir de ellas, inferir la dirección de la mirada. Para entender este método, conviene aclarar antes cómo el microcontrolador procesa una imagen. Al capturar un fotograma, el \emph{ESP32} lo almacena en un \emph{framebuffer}, es decir, un bloque de memoria reservado y estructurado como una matriz bidimensional. En formato de escala de grises, cada elemento de esta matriz contiene un número entero entre 0 y 255. Este valor representa la intensidad lumínica del píxel en esa posición espacial (un 0 equivale a oscuridad absoluta y 255 a saturación blanca). Con el fin de intensificar el contraste y eliminar posibles sombras indeseadas, el sistema incorpora un diodo emisor de luz infrarroja (LED IR) como fuente de iluminación complementaria. Debido a que su longitud de onda supera a la del espectro visible, esta radiación resulta imperceptible para el ojo humano, aunque los sensores fotográficos digitales sí logran captarla. Esta característica proporciona una iluminación constante que no encandila ni genera fatiga visual al usuario durante su funcionamiento. Cabe destacar que el sensor del \emph{ESP32-CAM} incluye de fábrica un filtro físico bloqueador de infrarrojos, por lo que fue necesario retirarlo manualmente. Tras este procedimiento, el LED IR se posicionó de forma adyacente a la lente de la cámara para asegurar una incidencia directa sobre la región ocular.
 
 \begin{figure}[H]
     \centering
@@ -484,6 +497,11 @@ El modelo basado en \emph{MobileNetV2 0.1} no se llegó a probar en la placa. Si
 
 \subsubsection{TensorFlow Lite}
 
+\keyword{OBSERVACIÓN VOLENTINI 14: "Falta ir vinculando cada intento, Algo como "Al fallar la implementación con Edge Impulse se intento una nueva aproximación utilizando ..."
+}
+
+\keyword{CORRECCIÓN: Claude xd}
+
 Una herramienta muy utilizada en \emph{Machine Learning} es el \emph{framework} de código abierto \emph{TensorFlow}~\cite{tensorflow} (\emph{TF}). Está diseñado para entrenar y ejecutar modelos de redes neuronales propios o ya existentes. Sin embargo, no está optimizado para correr redes en sistemas con \emph{hardware} limitado como los \emph{ESP32}. Por este motivo, \emph{Google} desarrolló una versión más liviana, llamada \emph{TensorFlow Lite} (\emph{TFLite}). Su variante específica para arquitecturas sin sistema operativo es \emph{TensorFlow Lite for Microcontrollers} (\emph{TFLM}).
 
 %Como siguiente paso, se optó por entrenar un modelo propio utilizando imágenes capturadas directamente por el \emph{ESP32-CAM}. A diferencia de \emph{Edge Impulse}, que automatiza el proceso pero restringe las decisiones de diseño, este nuevo enfoque otorga una libertad de personalización absoluta. Permite tener control total sobre cada etapa del flujo de trabajo, como elegir individualmente las capas matemáticas, ajustar los parámetros de entrenamiento o definir la estrategia exacta de compresión y exportación. Esta independencia resulta vital para adaptar el modelo a las limitaciones del microcontrolador y además se elimina la sobrecarga de código genérico que suele imponer una plataforma cerrada.
@@ -580,6 +598,10 @@ La principal ventaja de este esquema es la capacidad de procesamiento disponible
 Al mover la detección al dispositivo cliente, la aceleración de redes neuronales que ofrece el \emph{ESP32-S3} dejó de ser necesaria. Por lo tanto, se volvió a utilizar el \emph{ESP32-CAM} para la captura de imágenes.
 
 A continuación se desarrollan los dos métodos evaluados, que son las redes neuronales preentrenadas \emph{MediaPipe}~\cite{mediapipe} y \emph{WebGazer}~\cite{webgazer}, y \emph{OpenCV} con la Transformada de Hough~\cite{opencv_features,opencv_houghcircles}.
+
+\keyword{OBSERVACIONES VOLENTINI 15 Y 16: "tres, aun cuando son redes neuronales y OpenCV" // "Por lo entendí ninguno de los tres se uso al final, asi que habría que reescribir este parrafa para contar que se evaluaron cuatro y se descartaron tres..."}
+
+\keyword{CORRECCIÓN: En el marco del procesamiento remoto se evaluaron cuatro métodos en total, de los cuales los tres primeros —basados en la detección de coordenadas— fueron finalmente descartados. A continuación se desarrollan estas tres alternativas: las redes neuronales preentrenadas \emph{MediaPipe}~\cite{mediapipe} y \emph{WebGazer}~\cite{webgazer}, y la detección geométrica mediante \emph{OpenCV} con la Transformada de Hough~\cite{opencv_features,opencv_houghcircles}. El cuarto método, basado en el reconocimiento de patrones de mirada y adoptado como solución definitiva, se detalla en la siguiente subsección.}
 
 \subsubsection{MediaPipe y WebGazer}
 
@@ -805,6 +827,10 @@ Las preguntas de los compañeros también pasan por el módulo central, pero no 
 
 %El módulo central, basado en un microcontrolador de la familia \emph{ESP32}, dispone de cuatro memorias con características distintas (Fig. \ref{fig:mapa_memoria}). La memoria flash retiene su contenido sin alimentación, pero su acceso es lento y su capacidad es reducida. La SRAM interna es rápida, aunque también tiene un tamaño limitado y se borra al apagar el equipo. La PSRAM es una memoria externa al chip, más lenta que la SRAM interna pero de mayor capacidad, y también se borra al apagar el equipo. La tarjeta microSD ofrece un espacio mucho mayor y tampoco pierde los datos. La ubicación de cada tipo de información responde a tres criterios. El primero es si debe conservarse al apagar el equipo. El segundo es con qué frecuencia cambia. El tercero es cuánto espacio ocupa.
 
+\keyword{OBSERVACIONES VOLENTINI 17 y 18: "revisar el uso recurrente de liviano y pesado en lugar de pequeño y voluminoso (o grande)" // "pequeñas"}
+
+\keyword{CORRECCIÓN: Claude}
+
 El módulo central, basado en un microcontrolador de la familia \emph{ESP32}, dispone de cuatro memorias con características distintas (Fig. \ref{fig:mapa_memoria}). La ubicación de cada tipo de información responde a tres criterios. El primero es si debe conservarse al apagar el equipo. El segundo es con qué frecuencia cambia. El tercero es cuánto espacio ocupa.
 
 %La memoria flash guarda información persistente, que rara vez cambia y que ocupa poco espacio. Se divide en tres partes, cada una destinada a un tipo de dato distinto.
@@ -872,6 +898,10 @@ En esta sección se justifica la elección de la familia \emph{ESP32} frente a o
 
 Para implementar los dos módulos se compararon distintas placas de desarrollo. Los criterios de evaluación fueron el costo, la conectividad Wi-Fi integrada y la facilidad de adquisición. También se consideró que cada módulo necesita periféricos específicos. El módulo de captura requiere una cámara, y el módulo central, un medio para almacenar la base de datos.
 
+\keyword{OBSERVACIONES VOLENTINI 19: "seleccionaron"}
+
+\keyword{CORRECCIÓN: Para implementar los dos módulos se seleccionaron distintas placas de desarrollo. Los criterios de evaluación fueron el costo, la conectividad Wi-Fi integrada y la facilidad de adquisición. También se consideró que cada módulo necesita periféricos específicos. El módulo de captura requiere una cámara, y el módulo central, un medio para almacenar la base de datos.}
+
 Se optó por la familia \emph{ESP32}, de la empresa \emph{Espressif Systems}, cuyas características se describieron en el capítulo~\ref{Chapter2}. Sus placas integran la conectividad Wi-Fi en el mismo chip y tienen un costo de entre 6 y 25 USD a octubre de 2026. Además, se consiguen con facilidad, tanto en el mercado local como a través de tiendas internacionales. La familia también ofrece variantes que reúnen en un solo dispositivo los periféricos que necesita cada módulo, como una cámara, una pantalla o una ranura para tarjeta microSD. Esto permitió implementar ambos con microcontroladores de la misma familia y, por lo tanto, con las mismas herramientas de desarrollo. Los dos se programaron sobre el \emph{framework} de \emph{Arduino}, en \emph{Visual Studio Code} con la extensión \emph{PlatformIO}. Se eligió esta extensión porque facilita la estructuración del código y, al compilar, procesa únicamente los archivos modificados, lo que reduce el tiempo de cada prueba.
 
 
@@ -890,6 +920,10 @@ A continuación se detallan las alternativas consideradas y los motivos de su de
 \end{itemize}
 
 %Por su parte, las placas de la familia \emph{ESP32} son compatibles con las bibliotecas de \emph{Arduino}. Esto agilizó el desarrollo y las pruebas durante las etapas iniciales del proyecto.
+
+\keyword{OBSERVACIONES VOLENTINI 20: "Yo lo quitaría por completo, tiene varios errores en algunas de las especificaciones y criterios"}
+
+\keyword{CORRECCIÓN: (weno perdon :c) *borrarlo. Opcion 2: Reemplazarlo por: Para el desarrollo de los módulos se descartaron plataformas tradicionales de 8 bits (como \emph{Arduino Uno}) por carecer de conectividad inalámbrica y memoria suficiente, así como computadoras de placa reducida basadas en sistemas operativos (como \emph{Raspberry Pi Zero 2 W}), que introducen tiempos de arranque, mayor consumo energético y una complejidad innecesaria para esta aplicación. Asimismo, frente a alternativas de otras familias de 32 bits que requieren múltiples periféricos externos, se optó por el ecosistema \emph{Espressif}, ya que ofrece placas comerciales con conectividad Wi-Fi nativa e integración directa de cámara, lector microSD o pantalla según los requerimientos de cada módulo.}
 
 \subsection{Módulo de captura}
 
@@ -925,6 +959,30 @@ Frente a placas de otras marcas, la principal ventaja del \emph{ESP32-CAM} es el
         \emph{Arduino UNO R4 WiFi} & 30 USD & \emph{Arducam Mini 2MP}, 26 USD & 56 USD \\
         \hline
         \emph{Raspberry Pi Zero 2 W} & 30 USD & \emph{Camera Module 3}, 25 a 35 USD & 55 a 65 USD \\
+        \hline
+    \end{tabular}
+\end{table}
+
+\keyword{OBSERVACIONES VOLENTINI 21: "depende que hagan con la sección anterior eventualemnte tambien habria que quitarla"}
+
+\keyword{CORRECCIÓN: *borrarla OPCIÓN 2: Reemplazar por:}
+
+\begin{table}[H]
+    \centering
+    \renewcommand{\arraystretch}{1.4}
+    \caption{Comparación técnica de placas \emph{Espressif} evaluadas para el sistema}
+    \label{tab:comparacion_espressif}
+    \begin{tabular}{|>{\raggedright\arraybackslash}m{0.24\textwidth}|>{\centering\arraybackslash}m{0.15\textwidth}|>{\centering\arraybackslash}m{0.15\textwidth}|>{\centering\arraybackslash}m{0.16\textwidth}|>{\centering\arraybackslash}m{0.18\textwidth}|}
+        \hline
+        \multicolumn{1}{|c|}{\textbf{Placa}} & \textbf{Interfaz cámara (DVP)} & \textbf{PSRAM integrada} & \textbf{Aceleración vectorial (IA)} & \textbf{Pantalla y microSD} \\
+        \hline
+        \emph{ESP32} clásico & No & No & No & No \\
+        \hline
+        \emph{ESP32-CAM} & Sí & Sí (4 MB) & No & Solo microSD \\
+        \hline
+        \emph{ESP32-S3} (con cámara) & Sí & Sí (8 MB) & Sí & No (requiere módulo) \\
+        \hline
+        \emph{CYD} / \emph{ONX3248G035} & No & No / Limitada & No & Sí (integrados) \\
         \hline
     \end{tabular}
 \end{table}

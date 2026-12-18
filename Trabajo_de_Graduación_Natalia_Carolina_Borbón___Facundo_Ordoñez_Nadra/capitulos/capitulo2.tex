@@ -225,7 +225,11 @@ En función de los requerimientos de este proyecto, se planteó como hipótesis 
 
 \section{Sistemas Embebidos y Control Gráfico}
 
-Los sistemas embebidos suelen construirse en torno a un microcontrolador, como los de la familia \emph{ESP32}~\cite{esp32_datasheet}. Para mostrar interfaces gráficas con sus recursos limitados existen bibliotecas como \emph{LVGL}~\cite{lvgl}. Primero se presentan los microcontroladores y luego las interfaces gráficas embebidas. 
+Los sistemas embebidos suelen construirse en torno a un microcontrolador, como los de la familia \emph{ESP32}~\cite{esp32_datasheet}. Para mostrar interfaces gráficas con sus recursos limitados existen bibliotecas como \emph{LVGL}~\cite{lvgl}. Primero se presentan los microcontroladores y luego las interfaces gráficas embebidas.
+
+\keyword{OBSERVACIÓN VOLENTINI 1: "Mejorar la redacción"}
+
+\keyword{CORRECCIÓN: El núcleo de un sistema embebido suele ser un microcontrolador, tal como los de la familia \emph{ESP32}~\cite{esp32_datasheet}. Ante sus limitaciones de memoria y procesamiento, bibliotecas como \emph{LVGL}~\cite{lvgl} permiten gestionar interfaces gráficas con fluidez. A continuación, se detallan las características de estos procesadores y los fundamentos del control visual.} 
 
 \subsection{Microcontroladores y familia ESP32}
 
@@ -265,6 +269,10 @@ De esta forma, para usar \emph{LVGL} con otra pantalla u otro periférico de ent
 
 En el ámbito del \emph{hardware} comercial de bajo costo, esta combinación de pantalla, interfaz táctil y microcontrolador suele integrarse en módulos compactos denominados comúnmente \emph{Cheap Yellow Display} (\emph{CYD}). Estas placas incorporan un SoC \emph{ESP32}, un panel TFT y un controlador táctil resistivo (Fig. \ref{fig:esp32cyd}). El uso de \emph{LVGL} sobre estas plataformas permite ejecutar interfaces interactivas fluidas directamente en el dispositivo embebido de manera autónoma.
 
+\keyword{OBSERVACIÓN VOLENTINI 2: "Esto esta MAL!! no se denomina CYD a cualquier sistema compacto de pantalla y microcontrolador, ese nombre es ESPECIFICO del ESP32 que se menciona despues."}
+
+\keyword{CORRECCIÓN: En el ámbito del \emph{hardware} comercial de bajo costo, esta combinación de pantalla, interfaz táctil y microcontrolador suele integrarse en módulos compactos todo en uno. Un ejemplo muy difundido es la placa basada en ESP32 conocida como \emph{Cheap Yellow Display} (CYD), que incorpora un panel TFT y un controlador táctil resistivo (Fig. 2.7). El uso de LVGL sobre este tipo de plataformas permite ejecutar interfaces interactivas fluidas de manera autónoma.}
+
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.4\textwidth]{figuras/esp32cyd.png}
@@ -273,6 +281,8 @@ En el ámbito del \emph{hardware} comercial de bajo costo, esta combinación de 
 \end{figure}
 
 \section{Redes y Comunicaciones}
+
+\keyword{OBSERVACIÓN VOLENTINI 3, 4, 5, 6 y 7: PARA NATTY}
 
 Las redes locales Wi-Fi son uno de los medios por los que pueden comunicarse los dispositivos. Esta comunicación se rige por protocolos organizados en capas, y algunos de ellos permiten transmitir video de forma continua. Primero se presentan las redes locales Wi-Fi. Luego se describen los protocolos de comunicación junto con la transmisión de video. 
 
@@ -346,6 +356,8 @@ La comunicación en una red de datos se rige por protocolos que definen cómo se
 %\keyword{Imagen de protocolos con circulitos para señalar (Natty)}
 
 \section{Arquitectura de una aplicación web}
+
+\keyword{OBSERVACIÓN VOLENTINI 8: PARA NATTY}
 
 En el desarrollo de \emph{software}, las aplicaciones web suelen combinar el modelo cliente/servidor con el patrón MVC~\cite{wiki_mvc}. Con este enfoque, la aplicación se divide en tres partes, que son el \emph{frontend}, el \emph{backend} y la base de datos. En esta sección se explican primero el modelo cliente/servidor y el patrón MVC, y luego cada una de estas tres partes.
 

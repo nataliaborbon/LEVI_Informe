@@ -16,86 +16,86 @@
 \contentsline {section}{\numberline {2.3}Redes y Comunicaciones}{10}{section.28}%
 \contentsline {subsection}{\numberline {2.3.1}Redes locales Wi-Fi}{10}{subsection.29}%
 \contentsline {subsection}{\numberline {2.3.2}Protocolos de comunicación y transmisión de video}{11}{subsection.31}%
-\contentsline {section}{\numberline {2.4}Arquitectura de una aplicación web}{12}{section.33}%
+\contentsline {section}{\numberline {2.4}Arquitectura de una aplicación web}{13}{section.33}%
 \contentsline {subsection}{\numberline {2.4.1}Modelo Cliente/Servidor}{13}{subsection.34}%
-\contentsline {subsection}{\numberline {2.4.2}Patrón de diseño Modelo-Vista-Controlador (MVC)}{13}{subsection.36}%
-\contentsline {subsection}{\numberline {2.4.3}Frontend}{14}{subsection.38}%
+\contentsline {subsection}{\numberline {2.4.2}Patrón de diseño Modelo-Vista-Controlador (MVC)}{14}{subsection.36}%
+\contentsline {subsection}{\numberline {2.4.3}Frontend}{15}{subsection.38}%
 \contentsline {subsection}{\numberline {2.4.4}Backend}{16}{subsection.40}%
-\contentsline {subsection}{\numberline {2.4.5}Base de datos}{17}{subsection.43}%
-\contentsline {chapter}{\numberline {3}Diseño e implementación}{20}{chapter.45}%
-\contentsline {section}{\numberline {3.1}Requisitos y especificaciones del sistema}{20}{section.46}%
-\contentsline {subsection}{\numberline {3.1.1}Requisitos funcionales}{20}{subsection.47}%
-\contentsline {subsection}{\numberline {3.1.2}Requisitos técnicos}{21}{subsection.48}%
-\contentsline {subsection}{\numberline {3.1.3}Restricciones de diseño}{22}{subsection.49}%
-\contentsline {section}{\numberline {3.2}Detector ocular}{22}{section.50}%
-\contentsline {subsection}{\numberline {3.2.1}Procesamiento local como planteamiento inicial}{23}{subsection.52}%
-\contentsline {subsubsection}{Umbral de oscuridad y brillantez}{24}{section*.53}%
-\contentsline {subsubsection}{Edge Impulse}{26}{section*.57}%
-\contentsline {subsubsection}{TensorFlow Lite}{28}{section*.61}%
-\contentsline {subsubsection}{Conclusión del procesamiento local}{32}{section*.74}%
-\contentsline {subsection}{\numberline {3.2.2}Procesamiento remoto por coordenadas}{32}{subsection.75}%
-\contentsline {subsubsection}{MediaPipe y WebGazer}{33}{section*.76}%
-\contentsline {subsubsection}{OpenCV y Transformada de Hough}{34}{section*.79}%
-\contentsline {subsubsection}{Conclusión del procesamiento remoto por coordenadas}{35}{section*.81}%
-\contentsline {subsection}{\numberline {3.2.3}Template Matching como solución adoptada}{35}{subsection.82}%
-\contentsline {subsubsection}{Calibración}{35}{section*.83}%
-\contentsline {subsubsection}{Preprocesamiento de fotogramas}{36}{section*.85}%
-\contentsline {subsubsection}{Comparación de plantillas}{37}{section*.87}%
-\contentsline {section}{\numberline {3.3}Arquitectura del sistema}{38}{section.89}%
-\contentsline {subsection}{\numberline {3.3.1}Funciones de cada módulo}{39}{subsection.91}%
-\contentsline {subsubsection}{Módulo de captura}{39}{section*.92}%
-\contentsline {subsubsection}{Módulo central}{39}{section*.93}%
-\contentsline {subsubsection}{Dispositivos cliente}{39}{section*.94}%
-\contentsline {subsection}{\numberline {3.3.2}Interacción entre módulos}{40}{subsection.95}%
-\contentsline {subsection}{\numberline {3.3.3}Mapa de memoria}{40}{subsection.96}%
-\contentsline {section}{\numberline {3.4}Microcontroladores y periféricos}{42}{section.98}%
-\contentsline {subsection}{\numberline {3.4.1}Elección de la familia ESP32}{42}{subsection.99}%
-\contentsline {subsection}{\numberline {3.4.2}Módulo de captura}{43}{subsection.100}%
-\contentsline {subsubsection}{Placa}{43}{section*.101}%
-\contentsline {subsubsection}{Cámara}{43}{section*.104}%
-\contentsline {subsubsection}{Conexión de la cámara}{44}{section*.106}%
-\contentsline {subsection}{\numberline {3.4.3}Módulo central}{45}{subsection.109}%
-\contentsline {subsubsection}{Placa inicial}{45}{section*.110}%
-\contentsline {subsubsection}{Placa adoptada}{46}{section*.111}%
-\contentsline {subsubsection}{Almacenamiento en microSD}{47}{section*.114}%
-\contentsline {subsubsection}{Pantalla y panel táctil}{47}{section*.116}%
-\contentsline {section}{\numberline {3.5}Red y comunicación}{48}{section.119}%
-\contentsline {subsection}{\numberline {3.5.1}Red Wi-Fi local}{49}{subsection.120}%
-\contentsline {subsection}{\numberline {3.5.2}Acceso a la aplicación}{50}{subsection.122}%
-\contentsline {subsection}{\numberline {3.5.3}Transmisión de video}{50}{subsection.123}%
-\contentsline {subsection}{\numberline {3.5.4}Comunicación con el módulo central}{51}{subsection.125}%
-\contentsline {section}{\numberline {3.6}Aplicación web}{52}{section.127}%
-\contentsline {subsection}{\numberline {3.6.1}Base de datos}{53}{subsection.129}%
-\contentsline {subsubsection}{Creación y configuración}{53}{section*.130}%
-\contentsline {subsubsection}{Estructura de las tablas}{54}{section*.132}%
-\contentsline {subsection}{\numberline {3.6.2}Backend}{57}{subsection.135}%
-\contentsline {subsubsection}{Modelos}{57}{section*.136}%
-\contentsline {subsubsection}{Controladores}{58}{section*.137}%
-\contentsline {subsubsection}{Servicios}{59}{section*.138}%
-\contentsline {subsubsection}{Repositorios}{60}{section*.139}%
-\contentsline {subsubsection}{Gestión de sesiones}{61}{section*.140}%
-\contentsline {subsection}{\numberline {3.6.3}Frontend}{62}{subsection.142}%
-\contentsline {subsubsection}{Entorno y herramientas}{62}{section*.143}%
-\contentsline {subsubsection}{Estructura interna}{63}{section*.145}%
-\contentsline {subsubsection}{Recepción de datos y ejecución del detector}{64}{section*.147}%
-\contentsline {subsubsection}{Pantallas}{66}{section*.149}%
-\contentsline {section}{\numberline {3.7}Interfaz de usuario táctil}{69}{section.153}%
-\contentsline {subsection}{\numberline {3.7.1}Bibliotecas y controladores}{69}{subsection.154}%
-\contentsline {subsection}{\numberline {3.7.2}Funcionamiento}{70}{subsection.155}%
-\contentsline {subsection}{\numberline {3.7.3}Vistas}{70}{subsection.156}%
-\contentsline {section}{\numberline {3.8}Alimentación}{73}{section.161}%
-\contentsline {subsection}{\numberline {3.8.1}Requisitos previos}{73}{subsection.162}%
-\contentsline {subsection}{\numberline {3.8.2}Presupuesto de consumo por módulo}{73}{subsection.163}%
-\contentsline {subsection}{\numberline {3.8.3}Alternativas propuestas}{74}{subsection.166}%
-\contentsline {subsection}{\numberline {3.8.4}Detalle de la solución adoptada}{75}{subsection.168}%
-\contentsline {subsection}{\numberline {3.8.5}Circuito de alimentación del \emph {ONX3248G035}}{76}{subsection.172}%
-\contentsline {subsection}{\numberline {3.8.6}Verificaciones operativas finales}{77}{subsection.173}%
-\contentsline {section}{\numberline {3.9}Diseño físico}{78}{section.176}%
-\contentsline {subsection}{\numberline {3.9.1}Circuitos}{78}{subsection.177}%
-\contentsline {subsection}{\numberline {3.9.2}PCB}{79}{subsection.181}%
-\contentsline {subsection}{\numberline {3.9.3}Montaje}{81}{subsection.183}%
-\contentsline {section}{\numberline {3.10}Costo total de desarrollo}{82}{section.185}%
-\contentsline {chapter}{\numberline {4}Conclusiones}{84}{chapter.187}%
-\contentsline {section}{\numberline {4.1}Resultados obtenidos}{84}{section.188}%
-\contentsline {section}{\numberline {4.2}Trabajo futuro}{85}{section.189}%
-\contentsline {chapter}{Bibliograf\'{\i }a}{87}{appendix*.190}%
+\contentsline {subsection}{\numberline {2.4.5}Base de datos}{18}{subsection.43}%
+\contentsline {chapter}{\numberline {3}Diseño e implementación}{21}{chapter.45}%
+\contentsline {section}{\numberline {3.1}Requisitos y especificaciones del sistema}{21}{section.46}%
+\contentsline {subsection}{\numberline {3.1.1}Requisitos funcionales}{21}{subsection.47}%
+\contentsline {subsection}{\numberline {3.1.2}Requisitos técnicos}{22}{subsection.48}%
+\contentsline {subsection}{\numberline {3.1.3}Restricciones de diseño}{23}{subsection.49}%
+\contentsline {section}{\numberline {3.2}Detector ocular}{23}{section.50}%
+\contentsline {subsection}{\numberline {3.2.1}Procesamiento local como planteamiento inicial}{24}{subsection.52}%
+\contentsline {subsubsection}{Umbral de oscuridad y brillantez}{25}{section*.53}%
+\contentsline {subsubsection}{Edge Impulse}{27}{section*.57}%
+\contentsline {subsubsection}{TensorFlow Lite}{29}{section*.61}%
+\contentsline {subsubsection}{Conclusión del procesamiento local}{33}{section*.74}%
+\contentsline {subsection}{\numberline {3.2.2}Procesamiento remoto por coordenadas}{33}{subsection.75}%
+\contentsline {subsubsection}{MediaPipe y WebGazer}{34}{section*.76}%
+\contentsline {subsubsection}{OpenCV y Transformada de Hough}{35}{section*.79}%
+\contentsline {subsubsection}{Conclusión del procesamiento remoto por coordenadas}{36}{section*.81}%
+\contentsline {subsection}{\numberline {3.2.3}Template Matching como solución adoptada}{36}{subsection.82}%
+\contentsline {subsubsection}{Calibración}{37}{section*.83}%
+\contentsline {subsubsection}{Preprocesamiento de fotogramas}{37}{section*.85}%
+\contentsline {subsubsection}{Comparación de plantillas}{38}{section*.87}%
+\contentsline {section}{\numberline {3.3}Arquitectura del sistema}{39}{section.89}%
+\contentsline {subsection}{\numberline {3.3.1}Funciones de cada módulo}{40}{subsection.91}%
+\contentsline {subsubsection}{Módulo de captura}{40}{section*.92}%
+\contentsline {subsubsection}{Módulo central}{40}{section*.93}%
+\contentsline {subsubsection}{Dispositivos cliente}{40}{section*.94}%
+\contentsline {subsection}{\numberline {3.3.2}Interacción entre módulos}{41}{subsection.95}%
+\contentsline {subsection}{\numberline {3.3.3}Mapa de memoria}{41}{subsection.96}%
+\contentsline {section}{\numberline {3.4}Microcontroladores y periféricos}{43}{section.98}%
+\contentsline {subsection}{\numberline {3.4.1}Elección de la familia ESP32}{43}{subsection.99}%
+\contentsline {subsection}{\numberline {3.4.2}Módulo de captura}{44}{subsection.100}%
+\contentsline {subsubsection}{Placa}{44}{section*.101}%
+\contentsline {subsubsection}{Cámara}{45}{section*.105}%
+\contentsline {subsubsection}{Conexión de la cámara}{46}{section*.107}%
+\contentsline {subsection}{\numberline {3.4.3}Módulo central}{47}{subsection.110}%
+\contentsline {subsubsection}{Placa inicial}{47}{section*.111}%
+\contentsline {subsubsection}{Placa adoptada}{48}{section*.112}%
+\contentsline {subsubsection}{Almacenamiento en microSD}{49}{section*.115}%
+\contentsline {subsubsection}{Pantalla y panel táctil}{49}{section*.117}%
+\contentsline {section}{\numberline {3.5}Red y comunicación}{50}{section.120}%
+\contentsline {subsection}{\numberline {3.5.1}Red Wi-Fi local}{51}{subsection.121}%
+\contentsline {subsection}{\numberline {3.5.2}Acceso a la aplicación}{52}{subsection.123}%
+\contentsline {subsection}{\numberline {3.5.3}Transmisión de video}{52}{subsection.124}%
+\contentsline {subsection}{\numberline {3.5.4}Comunicación con el módulo central}{53}{subsection.126}%
+\contentsline {section}{\numberline {3.6}Aplicación web}{54}{section.128}%
+\contentsline {subsection}{\numberline {3.6.1}Base de datos}{55}{subsection.130}%
+\contentsline {subsubsection}{Creación y configuración}{55}{section*.131}%
+\contentsline {subsubsection}{Estructura de las tablas}{56}{section*.133}%
+\contentsline {subsection}{\numberline {3.6.2}Backend}{59}{subsection.136}%
+\contentsline {subsubsection}{Modelos}{59}{section*.137}%
+\contentsline {subsubsection}{Controladores}{60}{section*.138}%
+\contentsline {subsubsection}{Servicios}{61}{section*.139}%
+\contentsline {subsubsection}{Repositorios}{62}{section*.140}%
+\contentsline {subsubsection}{Gestión de sesiones}{63}{section*.141}%
+\contentsline {subsection}{\numberline {3.6.3}Frontend}{64}{subsection.143}%
+\contentsline {subsubsection}{Entorno y herramientas}{64}{section*.144}%
+\contentsline {subsubsection}{Estructura interna}{65}{section*.146}%
+\contentsline {subsubsection}{Recepción de datos y ejecución del detector}{66}{section*.148}%
+\contentsline {subsubsection}{Pantallas}{68}{section*.150}%
+\contentsline {section}{\numberline {3.7}Interfaz de usuario táctil}{71}{section.154}%
+\contentsline {subsection}{\numberline {3.7.1}Bibliotecas y controladores}{71}{subsection.155}%
+\contentsline {subsection}{\numberline {3.7.2}Funcionamiento}{72}{subsection.156}%
+\contentsline {subsection}{\numberline {3.7.3}Vistas}{72}{subsection.157}%
+\contentsline {section}{\numberline {3.8}Alimentación}{75}{section.162}%
+\contentsline {subsection}{\numberline {3.8.1}Requisitos previos}{75}{subsection.163}%
+\contentsline {subsection}{\numberline {3.8.2}Presupuesto de consumo por módulo}{75}{subsection.164}%
+\contentsline {subsection}{\numberline {3.8.3}Alternativas propuestas}{76}{subsection.167}%
+\contentsline {subsection}{\numberline {3.8.4}Detalle de la solución adoptada}{77}{subsection.169}%
+\contentsline {subsection}{\numberline {3.8.5}Circuito de alimentación del \emph {ONX3248G035}}{78}{subsection.173}%
+\contentsline {subsection}{\numberline {3.8.6}Verificaciones operativas finales}{79}{subsection.174}%
+\contentsline {section}{\numberline {3.9}Diseño físico}{80}{section.177}%
+\contentsline {subsection}{\numberline {3.9.1}Circuitos}{80}{subsection.178}%
+\contentsline {subsection}{\numberline {3.9.2}PCB}{81}{subsection.182}%
+\contentsline {subsection}{\numberline {3.9.3}Montaje}{83}{subsection.184}%
+\contentsline {section}{\numberline {3.10}Costo total de desarrollo}{84}{section.186}%
+\contentsline {chapter}{\numberline {4}Conclusiones}{86}{chapter.188}%
+\contentsline {section}{\numberline {4.1}Resultados obtenidos}{86}{section.189}%
+\contentsline {section}{\numberline {4.2}Trabajo futuro}{87}{section.190}%
+\contentsline {chapter}{Bibliograf\'{\i }a}{89}{appendix*.191}%
