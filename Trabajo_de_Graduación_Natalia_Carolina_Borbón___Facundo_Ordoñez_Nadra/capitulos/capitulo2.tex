@@ -164,7 +164,9 @@ La forma en que se organizan y conectan estas capas define la arquitectura de la
 
 \begin{itemize}
 
-\item Prealimentadas (\emph{Feedforward}): la información viaja de forma unidireccional, de la entrada a la salida. Se utilizan en problemas sencillos con datos livianos que no requieren memoria temporal.
+% Versión anterior (observaciones 17 y 18 de Volentini):
+%\item Prealimentadas (\emph{Feedforward}): la información viaja de forma unidireccional, de la entrada a la salida. Se utilizan en problemas sencillos con datos livianos que no requieren memoria temporal.
+\item Prealimentadas (\emph{Feedforward}): la información viaja de forma unidireccional, de la entrada a la salida. Se utilizan en problemas sencillos con volúmenes de datos reducidos que no requieren memoria temporal.
 
 \item Convolucionales (\emph{CNN}): utilizan filtros matemáticos para analizar datos espaciales por secciones. Son la arquitectura más utilizada para procesar imágenes y video.
 
@@ -172,7 +174,7 @@ La forma en que se organizan y conectan estas capas define la arquitectura de la
 
 \end{itemize}
 
-En función de los requerimientos de este proyecto, se planteó como hipótesis inicial el entrenamiento e implementación de un modelo convolucional liviano, cuyo desempeño y viabilidad sobre \emph{hardware} de bajos recursos se analizan en el capítulo~\ref{Chapter3}.
+En función de los requerimientos de este proyecto, se planteó como hipótesis inicial el entrenamiento e implementación de un modelo convolucional pequeño, cuyo desempeño y viabilidad sobre \emph{hardware} de bajos recursos se analizan en el capítulo~\ref{Chapter3}.
 
 
 % --- Versión anterior de Redes Neuronales Artificiales (reemplazada) ---
@@ -225,11 +227,14 @@ En función de los requerimientos de este proyecto, se planteó como hipótesis 
 
 \section{Sistemas Embebidos y Control Gráfico}
 
-Los sistemas embebidos suelen construirse en torno a un microcontrolador, como los de la familia \emph{ESP32}~\cite{esp32_datasheet}. Para mostrar interfaces gráficas con sus recursos limitados existen bibliotecas como \emph{LVGL}~\cite{lvgl}. Primero se presentan los microcontroladores y luego las interfaces gráficas embebidas.
+% Versión anterior (corregida por observación 1 de Volentini):
+%Los sistemas embebidos suelen construirse en torno a un microcontrolador, como los de la familia \emph{ESP32}~\cite{esp32_datasheet}. Para mostrar interfaces gráficas con sus recursos limitados existen bibliotecas como \emph{LVGL}~\cite{lvgl}. Primero se presentan los microcontroladores y luego las interfaces gráficas embebidas.
 
-\keyword{OBSERVACIÓN VOLENTINI 1: "Mejorar la redacción"}
+El núcleo de un sistema embebido suele ser un microcontrolador, como por ejemplo los de la familia \emph{ESP32}~\cite{esp32_datasheet}. Ante las limitaciones de memoria y procesamiento de estos dispositivos, existen bibliotecas específicas para gestionar interfaces gráficas con fluidez, entre ellas \emph{LVGL}~\cite{lvgl}. A continuación, se detallan las características de estos procesadores y los fundamentos del control visual.
 
-\keyword{CORRECCIÓN: El núcleo de un sistema embebido suele ser un microcontrolador, tal como los de la familia \emph{ESP32}~\cite{esp32_datasheet}. Ante sus limitaciones de memoria y procesamiento, bibliotecas como \emph{LVGL}~\cite{lvgl} permiten gestionar interfaces gráficas con fluidez. A continuación, se detallan las características de estos procesadores y los fundamentos del control visual.} 
+%\keyword{OBSERVACIÓN VOLENTINI 1: "Mejorar la redacción"}
+
+%\keyword{CORRECCIÓN: El núcleo de un sistema embebido suele ser un microcontrolador, tal como los de la familia \emph{ESP32}~\cite{esp32_datasheet}. Ante sus limitaciones de memoria y procesamiento, bibliotecas como \emph{LVGL}~\cite{lvgl} permiten gestionar interfaces gráficas con fluidez. A continuación, se detallan las características de estos procesadores y los fundamentos del control visual.} 
 
 \subsection{Microcontroladores y familia ESP32}
 
@@ -267,11 +272,14 @@ De esta forma, para usar \emph{LVGL} con otra pantalla u otro periférico de ent
 %    \item Controlador de dispositivo de entrada (\emph{Input Device Driver}): gestiona la lectura y calibración de periféricos interactivos, como pantallas táctiles resistivas o capacitivas, teclados y codificadores rotativos.
 %\end{itemize}
 
-En el ámbito del \emph{hardware} comercial de bajo costo, esta combinación de pantalla, interfaz táctil y microcontrolador suele integrarse en módulos compactos denominados comúnmente \emph{Cheap Yellow Display} (\emph{CYD}). Estas placas incorporan un SoC \emph{ESP32}, un panel TFT y un controlador táctil resistivo (Fig. \ref{fig:esp32cyd}). El uso de \emph{LVGL} sobre estas plataformas permite ejecutar interfaces interactivas fluidas directamente en el dispositivo embebido de manera autónoma.
+% Versión anterior (corregida por observación 2 de Volentini):
+%En el ámbito del \emph{hardware} comercial de bajo costo, esta combinación de pantalla, interfaz táctil y microcontrolador suele integrarse en módulos compactos denominados comúnmente \emph{Cheap Yellow Display} (\emph{CYD}). Estas placas incorporan un SoC \emph{ESP32}, un panel TFT y un controlador táctil resistivo (Fig. \ref{fig:esp32cyd}). El uso de \emph{LVGL} sobre estas plataformas permite ejecutar interfaces interactivas fluidas directamente en el dispositivo embebido de manera autónoma.
 
-\keyword{OBSERVACIÓN VOLENTINI 2: "Esto esta MAL!! no se denomina CYD a cualquier sistema compacto de pantalla y microcontrolador, ese nombre es ESPECIFICO del ESP32 que se menciona despues."}
+En el ámbito del \emph{hardware} comercial de bajo costo, esta combinación de pantalla, interfaz táctil y microcontrolador suele integrarse en módulos compactos todo en uno. Un ejemplo muy difundido es la placa basada en \emph{ESP32} conocida como \emph{Cheap Yellow Display} (\emph{CYD}), que incorpora un panel TFT y un controlador táctil resistivo (Fig. \ref{fig:esp32cyd}). El uso de \emph{LVGL} sobre este tipo de plataformas permite ejecutar interfaces interactivas fluidas de manera autónoma.
 
-\keyword{CORRECCIÓN: En el ámbito del \emph{hardware} comercial de bajo costo, esta combinación de pantalla, interfaz táctil y microcontrolador suele integrarse en módulos compactos todo en uno. Un ejemplo muy difundido es la placa basada en ESP32 conocida como \emph{Cheap Yellow Display} (CYD), que incorpora un panel TFT y un controlador táctil resistivo (Fig. 2.7). El uso de LVGL sobre este tipo de plataformas permite ejecutar interfaces interactivas fluidas de manera autónoma.}
+%\keyword{OBSERVACIÓN VOLENTINI 2: "Esto esta MAL!! no se denomina CYD a cualquier sistema compacto de pantalla y microcontrolador, ese nombre es ESPECIFICO del ESP32 que se menciona despues."}
+
+%\keyword{CORRECCIÓN: En el ámbito del \emph{hardware} comercial de bajo costo, esta combinación de pantalla, interfaz táctil y microcontrolador suele integrarse en módulos compactos todo en uno. Un ejemplo muy difundido es la placa basada en ESP32 conocida como \emph{Cheap Yellow Display} (CYD), que incorpora un panel TFT y un controlador táctil resistivo (Fig. 2.7). El uso de LVGL sobre este tipo de plataformas permite ejecutar interfaces interactivas fluidas de manera autónoma.}
 
 \begin{figure}[H]
     \centering
@@ -282,20 +290,37 @@ En el ámbito del \emph{hardware} comercial de bajo costo, esta combinación de 
 
 \section{Redes y Comunicaciones}
 
-\keyword{OBSERVACIÓN VOLENTINI 3, 4, 5, 6 y 7: PARA NATTY}
+%\keyword{OBSERVACIÓN VOLENTINI 3, 4, 5, 6 y 7: PARA NATTY}
 
 Las redes locales Wi-Fi son uno de los medios por los que pueden comunicarse los dispositivos. Esta comunicación se rige por protocolos organizados en capas, y algunos de ellos permiten transmitir video de forma continua. Primero se presentan las redes locales Wi-Fi. Luego se describen los protocolos de comunicación junto con la transmisión de video. 
 
 \subsection{Redes locales Wi-Fi}
 
-El estándar IEEE 802.11~\cite{ieee80211}, conocido comúnmente como Wi-Fi, define los protocolos para la implementación de redes de área local inalámbricas (WLAN). La topología de estas redes se estructura a través de dos modos de operación:
+% Versión anterior (corregida por observaciones 3 y 4 de Volentini):
+%El estándar IEEE 802.11~\cite{ieee80211}, conocido comúnmente como Wi-Fi, define los protocolos para la implementación de redes de área local inalámbricas (WLAN). La topología de estas redes se estructura a través de dos modos de operación:
+%
+%\begin{itemize}
+%    \item Modo Estación (\emph{Station} - STA): en esta configuración, el nodo inalámbrico actúa como cliente. Su función consiste en explorar el espectro de radiofrecuencia y detectar una red existente a través de su identificador (SSID). Luego se autentica mediante los protocolos de seguridad correspondientes (como WPA2/WPA3) y se asocia a un punto de acceso central para integrarse al tráfico de dicha red.
+%    \item Modo Punto de Acceso (\emph{Access Point} - AP o \emph{SoftAP}): en este modo, el dispositivo asume el rol de concentrador e iniciador de la red. Emite periódicamente tramas de sincronización para anunciar la presencia de la red, autentica a los nodos que solicitan conexión y gestiona la tabla de clientes asociados. Así, crea una infraestructura de red local independiente.
+%\end{itemize}
+%
+%En el marco de este trabajo, uno de los módulos del sistema se configura en modo \emph{Access Point} para generar una red local cerrada e independiente, mientras que los dispositivos de los usuarios se conectan a dicha red en modo Station (Fig. \ref{fig:esp32wifi}). Esto permite la comunicación directa entre todos los componentes sin depender de un \emph{router} externo ni de acceso a internet.
+
+El estándar IEEE 802.11~\cite{ieee80211}, conocido comúnmente como Wi-Fi, define los protocolos para la implementación de redes de área local inalámbricas (WLAN). Para estas redes se definen dos modos de operación:
 
 \begin{itemize}
-    \item Modo Estación (\emph{Station} - STA): en esta configuración, el nodo inalámbrico actúa como cliente. Su función consiste en explorar el espectro de radiofrecuencia y detectar una red existente a través de su identificador (SSID). Luego se autentica mediante los protocolos de seguridad correspondientes (como WPA2/WPA3) y se asocia a un punto de acceso central para integrarse al tráfico de dicha red.
-    \item Modo Punto de Acceso (\emph{Access Point} - AP o \emph{SoftAP}): en este modo, el dispositivo asume el rol de concentrador e iniciador de la red. Emite periódicamente tramas de sincronización para anunciar la presencia de la red, autentica a los nodos que solicitan conexión y gestiona la tabla de clientes asociados. Así, crea una infraestructura de red local independiente.
+    \item Modo Ad-Hoc: los dispositivos se comunican directamente entre sí, sin un equipo central que coordine la red.
+    \item Modo Infraestructura: la comunicación pasa por un punto de acceso (\emph{Access Point} - AP), que crea la red y la administra. Los demás dispositivos se conectan a él como estaciones (\emph{Station} - STA).
 \end{itemize}
 
-En el marco de este trabajo, uno de los módulos del sistema se configura en modo \emph{Access Point} para generar una red local cerrada e independiente, mientras que los dispositivos de los usuarios se conectan a dicha red en modo Station (Fig. \ref{fig:esp32wifi}). Esto permite la comunicación directa entre todos los componentes sin depender de un \emph{router} externo ni de acceso a internet.
+El microcontrolador \emph{ESP32} puede integrarse a una red de infraestructura de dos formas:
+
+\begin{itemize}
+    \item Modo Estación (\emph{Station} - STA): en esta configuración, el \emph{ESP32} actúa como cliente. Su función consiste en explorar el espectro de radiofrecuencia y detectar una red existente a través de su identificador (SSID). Luego se autentica mediante los protocolos de seguridad correspondientes (como WPA2/WPA3) y se asocia a un punto de acceso central para integrarse al tráfico de dicha red.
+    \item Modo Punto de Acceso (\emph{Access Point} - AP o \emph{SoftAP}): en este modo, el \emph{ESP32} asume el rol de concentrador e iniciador de la red. Emite periódicamente tramas de sincronización para anunciar la presencia de la red, autentica a los nodos que solicitan conexión y gestiona la tabla de clientes asociados. Así, crea una infraestructura de red local independiente.
+\end{itemize}
+
+En el marco de este trabajo, uno de los módulos del sistema se configura en modo \emph{Access Point} para generar una red local cerrada e independiente, mientras que los dispositivos de los usuarios se conectan a dicha red como estaciones (Fig. \ref{fig:esp32wifi}). Esto permite la comunicación entre todos los componentes sin depender de un \emph{router} externo ni de acceso a internet.
 
 \begin{figure}[H]
     \centering
@@ -306,7 +331,21 @@ En el marco de este trabajo, uno de los módulos del sistema se configura en mod
 
 \subsection{Protocolos de comunicación y transmisión de video}
 
-La comunicación en una red de datos se rige por protocolos que definen cómo se estructura, transmite y recibe la información. Estos protocolos se organizan en cuatro capas, según el modelo TCP/IP~\cite{saade_tcpip} (Fig. \ref{fig:tcpip}). La capa de acceso a la red transmite los datos a través del medio físico, como por ejemplo las redes Wi-Fi presentadas anteriormente. Sobre ella, la capa de Internet identifica a cada dispositivo y dirige los datos hacia su destino. La capa de transporte organiza el intercambio de datos entre los programas de cada equipo. Por último, la capa de aplicación reúne los protocolos que utilizan directamente esos programas. Cada capa se apoya en los servicios de la inferior.
+% Versión anterior (corregida por observaciones 5, 6 y 7 de Volentini):
+%La comunicación en una red de datos se rige por protocolos que definen cómo se estructura, transmite y recibe la información. Estos protocolos se organizan en cuatro capas, según el modelo TCP/IP~\cite{saade_tcpip} (Fig. \ref{fig:tcpip}). La capa de acceso a la red transmite los datos a través del medio físico, como por ejemplo las redes Wi-Fi presentadas anteriormente. Sobre ella, la capa de Internet identifica a cada dispositivo y dirige los datos hacia su destino. La capa de transporte organiza el intercambio de datos entre los programas de cada equipo. Por último, la capa de aplicación reúne los protocolos que utilizan directamente esos programas. Cada capa se apoya en los servicios de la inferior.
+
+La comunicación en una red de datos se rige por protocolos que definen cómo se estructura, transmite y recibe la información. Los que se utilizan en internet y en las redes locales forman el conjunto conocido como TCP/IP. Este conjunto se organiza en cuatro capas, que agrupan las siete del modelo de referencia OSI~\cite{saade_tcpip}. La capa de acceso a la red transmite los datos a través del medio físico, como por ejemplo las redes Wi-Fi presentadas anteriormente. Sobre ella, la capa de Internet identifica a cada dispositivo y dirige los datos hacia su destino. La capa de transporte organiza el intercambio de datos entre los programas de cada equipo. Por último, la capa de aplicación reúne los protocolos que utilizan directamente esos programas. Cada capa se apoya en los servicios de la inferior.
+
+Cada capa reúne numerosos protocolos, de los cuales el sistema utiliza solo algunos (Fig. \ref{fig:tcpip}).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{figuras/tcpip.png}
+    \caption{Protocolos del conjunto TCP/IP por capa, con los utilizados en el sistema resaltados}
+    \label{fig:tcpip}
+\end{figure}
+
+A continuación se describen brevemente los utilizados, desde la capa de Internet hasta la de aplicación.
 
 \begin{itemize}
     \item Protocolo IP (\textit{Internet Protocol}): estructura los datos en paquetes que contienen las direcciones de origen y destino para su entrega en la red. Estas direcciones identifican a cada dispositivo de manera unívoca. En redes locales, la dirección de cada dispositivo se establece mediante dos modalidades:
@@ -319,7 +358,9 @@ La comunicación en una red de datos se rige por protocolos que definen cómo se
 
     \item Protocolo TCP (\textit{Transmission Control Protocol}): antes del intercambio de datos, establece una conexión entre ambos equipos. Luego garantiza que la información llegue completa, sin alteraciones y en el mismo orden en que se envió. Si un paquete se pierde, lo vuelve a transmitir.
 
-    \item Protocolo UDP (\textit{User Datagram Protocol}): envía los datos sin establecer una conexión previa ni confirmar su recepción. Por este motivo resulta más rápido y liviano, pero es menos confiable que TCP.
+% Versión anterior (observaciones 17 y 18 de Volentini):
+%    \item Protocolo UDP (\textit{User Datagram Protocol}): envía los datos sin establecer una conexión previa ni confirmar su recepción. Por este motivo resulta más rápido y liviano, pero es menos confiable que TCP.
+    \item Protocolo UDP (\textit{User Datagram Protocol}): envía los datos sin establecer una conexión previa ni confirmar su recepción. Por este motivo resulta más rápido y simple, pero es menos confiable que TCP.
 
     \item Protocolo DHCP (\textit{Dynamic Host Configuration Protocol}): asigna de forma automática una dirección IP disponible a cada equipo que se asocia a la red, lo que agiliza la incorporación de nuevos dispositivos sin requerir configuraciones individuales. Se apoya en UDP.
 
@@ -330,12 +371,13 @@ La comunicación en una red de datos se rige por protocolos que definen cómo se
     \item Transmisión continua de video (\textit{Streaming} MJPEG): en lugar de realizar una petición HTTP por cada imagen, la técnica MJPEG (\textit{Motion} JPEG) mantiene una única conexión abierta para enviar una secuencia ininterrumpida de fotogramas JPEG independientes delimitados por un separador~\cite{rfc2046,whatwg_mixed_replace}. El cliente actualiza la imagen en pantalla a medida que recibe cada cuadro. De este modo, se logra una visualización de video fluida en tiempo real.
 \end{itemize}
 
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.85\textwidth]{figuras/tcpip.png}
-    \caption{Modelo TCP/IP con los protocolos utilizados en el sistema}
-    \label{fig:tcpip}
-\end{figure}
+% Ubicación y pie anteriores de la figura (movida antes de la lista):
+%\begin{figure}[H]
+%    \centering
+%    \includegraphics[width=0.85\textwidth]{figuras/tcpip.png}
+%    \caption{Modelo TCP/IP con los protocolos utilizados en el sistema}
+%    \label{fig:tcpip}
+%\end{figure}
 
 % Versión anterior de la subsección:
 %La comunicación en una red de datos se rige por protocolos que definen cómo se estructura, transmite y recibe la información. Dentro de estas reglas, el direccionamiento lógico permite identificar a cada dispositivo de manera unívoca para asegurar que los datos alcancen su destino.
@@ -357,7 +399,7 @@ La comunicación en una red de datos se rige por protocolos que definen cómo se
 
 \section{Arquitectura de una aplicación web}
 
-\keyword{OBSERVACIÓN VOLENTINI 8: PARA NATTY}
+%\keyword{OBSERVACIÓN VOLENTINI 8: PARA NATTY}
 
 En el desarrollo de \emph{software}, las aplicaciones web suelen combinar el modelo cliente/servidor con el patrón MVC~\cite{wiki_mvc}. Con este enfoque, la aplicación se divide en tres partes, que son el \emph{frontend}, el \emph{backend} y la base de datos. En esta sección se explican primero el modelo cliente/servidor y el patrón MVC, y luego cada una de estas tres partes.
 
@@ -473,7 +515,9 @@ Antes de aplicar la función, cada contraseña se combina con un \emph{salt}, un
     \label{fig:saltedhash}
 \end{figure}
 
-El protocolo HTTP no conserva información entre una petición y la siguiente, ya que trata a cada una de forma independiente. Por este motivo, el \emph{backend} necesita un mecanismo para reconocer a un usuario que ya inició sesión. Una solución habitual consiste en entregarle al cliente, una vez verificados su usuario y contraseña, una cadena única denominada \emph{token}. A partir de ese momento, el cliente la adjunta en cada petición, y el servidor la utiliza para identificar al usuario y comprobar sus permisos. Cuando la sesión finaliza o expira, esa cadena deja de ser válida.
+% Versión anterior de la primera oración (corregida por observación 8 de Volentini):
+%El protocolo HTTP no conserva información entre una petición y la siguiente, ya que trata a cada una de forma independiente.
+El protocolo HTTP no utiliza el concepto de sesión, por lo que trata a cada petición de forma independiente y no conserva información entre una y la siguiente. Por este motivo, el \emph{backend} necesita un mecanismo para reconocer a un usuario que ya inició sesión. Una solución habitual consiste en entregarle al cliente, una vez verificados su usuario y contraseña, una cadena única denominada \emph{token}. A partir de ese momento, el cliente la adjunta en cada petición, y el servidor la utiliza para identificar al usuario y comprobar sus permisos. Cuando la sesión finaliza o expira, esa cadena deja de ser válida.
 
 \subsection{Base de datos}
 
