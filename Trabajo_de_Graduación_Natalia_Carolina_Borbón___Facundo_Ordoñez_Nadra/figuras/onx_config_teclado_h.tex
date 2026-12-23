@@ -1,0 +1,140 @@
+% Módulo central mostrando la vista de configuración inicial (con el teclado), en horizontal.
+% Se compila por separado: lualatex onx_config_teclado_h.tex -> onx_config_teclado_h.pdf
+% Se dibuja sobre red_onx_apagada.png girada 90 grados en sentido horario.
+% La disposición replica screen_setup.cpp en horizontal (480x320 px): título en
+% Montserrat 20 en y = 10, etiquetas en Montserrat 16 a la izquierda de cada campo,
+% campos de 300 px de ancho con margen derecho de 15 px en y = 45, 105 y 165 px,
+% y botón de 200x45 px a 20 px del borde inferior. El teclado es el de LVGL en modo
+% minúsculas, ocupa la mitad inferior (480x160 px) y usa Montserrat 18. Al enfocar
+% la clave de tutor, el formulario sube 67 px para que el campo quede visible.
+% Colores del firmware: fondo 0x2C3E50, etiquetas blancas, campos y teclado del
+% tema claro de LVGL y botón 0x2196F3.
+\documentclass[tikz,border=0pt]{standalone}
+\usepackage{fontspec}
+\usepackage{fontawesome5}
+\newfontfamily\montserrat{Montserrat-Medium.otf}
+\usetikzlibrary{arrows.meta}
+
+\definecolor{pantalla}{RGB}{44,62,80}
+\definecolor{oscuro}{RGB}{255,255,255}
+\definecolor{campo}{RGB}{255,255,255}
+\definecolor{placeholder}{RGB}{176,176,176}
+\definecolor{icono}{RGB}{85,85,85}
+\definecolor{claro}{RGB}{33,33,33}
+\definecolor{boton}{RGB}{33,150,243}
+\definecolor{textoboton}{RGB}{255,255,255}
+\definecolor{fondoteclado}{RGB}{230,232,235}
+\definecolor{tecla}{RGB}{255,255,255}
+\definecolor{teclaespecial}{RGB}{200,203,208}
+
+\newcommand\fuenteveinte{\montserrat\fontsize{9.1}{10.6}\selectfont}
+\newcommand\fuentedieciocho{\montserrat\fontsize{8.2}{9.6}\selectfont}
+\newcommand\fuentedieciseis{\montserrat\fontsize{7.3}{8.6}\selectfont}
+
+\begin{document}
+\begin{tikzpicture}[x=0.01cm,y=0.01cm]
+\node[anchor=south west, inner sep=0] at (0,0) {\includegraphics[angle=-90,width=9.67cm]{red_onx_apagada.png}};
+% Área visible del panel en la imagen girada: (101,64)-(867,575), equivale a 480x320 px
+\begin{scope}[shift={(101,575)}, x=0.015958cm, y=-0.015969cm]
+  \fill[pantalla] (0,0) rectangle (480,320);
+  \clip (0,0) rectangle (480,320);
+  \begin{scope}[every node/.style={inner sep=0}]
+    \node[anchor=north, font=\fuenteveinte, text=oscuro] at (240,-57) {L.E.V.I. - Configurar Sistema};
+    \node[anchor=base east, font=\fuentedieciseis, text=oscuro] at (155,9.5) {Alumno:};
+    \fill[campo, rounded corners=0.06cm] (165,-22) rectangle (465,30);
+    \node[anchor=base west, font=\fuentedieciocho, text=placeholder] at (179,8.5) {Ej: Juan Perez};
+    \node[anchor=base east, font=\fuentedieciseis, text=oscuro] at (155,69.5) {Clave Profesor:};
+    \fill[campo, rounded corners=0.06cm] (165,38) rectangle (465,90);
+    \node[anchor=base west, font=\fuentedieciocho, text=placeholder] at (179,68.5) {Clave Profesor};
+    \node[font=\fontsize{7.3}{8}\selectfont, text=icono] at (444,64) {\faEyeSlash};
+    \node[anchor=base east, font=\fuentedieciseis, text=oscuro] at (155,129.5) {Clave Tutor:};
+    \fill[campo, rounded corners=0.06cm] (165,98) rectangle (465,150);
+    \node[anchor=base west, font=\fuentedieciocho, text=placeholder] at (179,128.5) {Clave Tutor};
+    \node[font=\fontsize{7.3}{8}\selectfont, text=icono] at (444,124) {\faEyeSlash};
+    \draw[claro, line width=0.25pt] (178,114) -- (178,134);
+    \fill[boton, rounded corners=0.06cm] (140,188) rectangle (340,233);
+    \node[font=\fuentedieciocho, text=textoboton] at (240,210.5) {Guardar};
+    \fill[fondoteclado] (0,160) rectangle (480,320);
+    \fill[teclaespecial, rounded corners=0.05cm] (4.00,164.00) rectangle (45.15,199.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (24.58,187.60) {1\#};
+    \fill[tecla, rounded corners=0.05cm] (49.15,164.00) rectangle (82.08,199.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (65.62,187.60) {q};
+    \fill[tecla, rounded corners=0.05cm] (86.08,164.00) rectangle (119.00,199.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (102.54,187.60) {w};
+    \fill[tecla, rounded corners=0.05cm] (123.00,164.00) rectangle (155.92,199.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (139.46,187.60) {e};
+    \fill[tecla, rounded corners=0.05cm] (159.92,164.00) rectangle (192.85,199.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (176.38,187.60) {r};
+    \fill[tecla, rounded corners=0.05cm] (196.85,164.00) rectangle (229.77,199.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (213.31,187.60) {t};
+    \fill[tecla, rounded corners=0.05cm] (233.77,164.00) rectangle (266.69,199.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (250.23,187.60) {y};
+    \fill[tecla, rounded corners=0.05cm] (270.69,164.00) rectangle (303.62,199.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (287.15,187.60) {u};
+    \fill[tecla, rounded corners=0.05cm] (307.62,164.00) rectangle (340.54,199.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (324.08,187.60) {i};
+    \fill[tecla, rounded corners=0.05cm] (344.54,164.00) rectangle (377.46,199.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (361.00,187.60) {o};
+    \fill[tecla, rounded corners=0.05cm] (381.46,164.00) rectangle (414.38,199.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (397.92,187.60) {p};
+    \fill[teclaespecial, rounded corners=0.05cm] (418.38,164.00) rectangle (476.00,199.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (447.19,187.60) {\faBackspace};
+    \fill[teclaespecial, rounded corners=0.05cm] (4.00,203.00) rectangle (68.80,238.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (36.40,226.60) {ABC};
+    \fill[tecla, rounded corners=0.05cm] (72.80,203.00) rectangle (105.20,238.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (89.00,226.60) {a};
+    \fill[tecla, rounded corners=0.05cm] (109.20,203.00) rectangle (141.60,238.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (125.40,226.60) {s};
+    \fill[tecla, rounded corners=0.05cm] (145.60,203.00) rectangle (178.00,238.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (161.80,226.60) {d};
+    \fill[tecla, rounded corners=0.05cm] (182.00,203.00) rectangle (214.40,238.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (198.20,226.60) {f};
+    \fill[tecla, rounded corners=0.05cm] (218.40,203.00) rectangle (250.80,238.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (234.60,226.60) {g};
+    \fill[tecla, rounded corners=0.05cm] (254.80,203.00) rectangle (287.20,238.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (271.00,226.60) {h};
+    \fill[tecla, rounded corners=0.05cm] (291.20,203.00) rectangle (323.60,238.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (307.40,226.60) {j};
+    \fill[tecla, rounded corners=0.05cm] (327.60,203.00) rectangle (360.00,238.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (343.80,226.60) {k};
+    \fill[tecla, rounded corners=0.05cm] (364.00,203.00) rectangle (396.40,238.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (380.20,226.60) {l};
+    \fill[teclaespecial, rounded corners=0.05cm] (400.40,203.00) rectangle (476.00,238.00);
+    \draw[claro, line width=0.6pt, -{Stealth[length=2.2pt]}] (444.70,217.50) -- (444.70,223.50) -- (431.70,223.50);
+    \fill[teclaespecial, rounded corners=0.05cm] (4.00,242.00) rectangle (39.67,277.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (21.83,265.60) {\_};
+    \fill[teclaespecial, rounded corners=0.05cm] (43.67,242.00) rectangle (79.33,277.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (61.50,265.60) {-};
+    \fill[tecla, rounded corners=0.05cm] (83.33,242.00) rectangle (119.00,277.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (101.17,265.60) {z};
+    \fill[tecla, rounded corners=0.05cm] (123.00,242.00) rectangle (158.67,277.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (140.83,265.60) {x};
+    \fill[tecla, rounded corners=0.05cm] (162.67,242.00) rectangle (198.33,277.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (180.50,265.60) {c};
+    \fill[tecla, rounded corners=0.05cm] (202.33,242.00) rectangle (238.00,277.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (220.17,265.60) {v};
+    \fill[tecla, rounded corners=0.05cm] (242.00,242.00) rectangle (277.67,277.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (259.83,265.60) {b};
+    \fill[tecla, rounded corners=0.05cm] (281.67,242.00) rectangle (317.33,277.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (299.50,265.60) {n};
+    \fill[tecla, rounded corners=0.05cm] (321.33,242.00) rectangle (357.00,277.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (339.17,265.60) {m};
+    \fill[teclaespecial, rounded corners=0.05cm] (361.00,242.00) rectangle (396.67,277.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (378.83,265.60) {.};
+    \fill[teclaespecial, rounded corners=0.05cm] (400.67,242.00) rectangle (436.33,277.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (418.50,265.60) {,};
+    \fill[teclaespecial, rounded corners=0.05cm] (440.33,242.00) rectangle (476.00,277.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (458.17,265.60) {:};
+    \fill[teclaespecial, rounded corners=0.05cm] (4.00,281.00) rectangle (69.14,316.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (36.57,304.60) {\faKeyboard};
+    \fill[teclaespecial, rounded corners=0.05cm] (73.14,281.00) rectangle (138.29,316.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (105.71,304.60) {\faChevronLeft};
+    \fill[tecla, rounded corners=0.05cm] (142.29,281.00) rectangle (337.71,316.00);
+    \fill[teclaespecial, rounded corners=0.05cm] (341.71,281.00) rectangle (406.86,316.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (374.29,304.60) {\faChevronRight};
+    \fill[teclaespecial, rounded corners=0.05cm] (410.86,281.00) rectangle (476.00,316.00);
+    \node[anchor=base, font=\fuentedieciocho, text=claro] at (443.43,304.60) {\faCheck};
+  \end{scope}
+\end{scope}
+\end{tikzpicture}
+\end{document}

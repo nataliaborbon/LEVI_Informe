@@ -1,0 +1,59 @@
+% Módulo central mostrando la vista de configuración inicial (formulario), en horizontal.
+% Se compila por separado: lualatex onx_config_formulario_h.tex -> onx_config_formulario_h.pdf
+% Se dibuja sobre red_onx_apagada.png girada 90 grados en sentido horario.
+% La disposición replica screen_setup.cpp en horizontal (480x320 px): título en
+% Montserrat 20 en y = 10, etiquetas en Montserrat 16 a la izquierda de cada campo,
+% campos de 300 px de ancho con margen derecho de 15 px en y = 45, 105 y 165 px,
+% y botón de 200x45 px a 20 px del borde inferior. El teclado es el de LVGL en modo
+% minúsculas, ocupa la mitad inferior (480x160 px) y usa Montserrat 18. Al enfocar
+% la clave de tutor, el formulario sube 67 px para que el campo quede visible.
+% Colores del firmware: fondo 0x2C3E50, etiquetas blancas, campos y teclado del
+% tema claro de LVGL y botón 0x2196F3.
+\documentclass[tikz,border=0pt]{standalone}
+\usepackage{fontspec}
+\usepackage{fontawesome5}
+\newfontfamily\montserrat{Montserrat-Medium.otf}
+\usetikzlibrary{arrows.meta}
+
+\definecolor{pantalla}{RGB}{44,62,80}
+\definecolor{oscuro}{RGB}{255,255,255}
+\definecolor{campo}{RGB}{255,255,255}
+\definecolor{placeholder}{RGB}{176,176,176}
+\definecolor{icono}{RGB}{85,85,85}
+\definecolor{claro}{RGB}{33,33,33}
+\definecolor{boton}{RGB}{33,150,243}
+\definecolor{textoboton}{RGB}{255,255,255}
+\definecolor{fondoteclado}{RGB}{230,232,235}
+\definecolor{tecla}{RGB}{255,255,255}
+\definecolor{teclaespecial}{RGB}{200,203,208}
+
+\newcommand\fuenteveinte{\montserrat\fontsize{9.1}{10.6}\selectfont}
+\newcommand\fuentedieciocho{\montserrat\fontsize{8.2}{9.6}\selectfont}
+\newcommand\fuentedieciseis{\montserrat\fontsize{7.3}{8.6}\selectfont}
+
+\begin{document}
+\begin{tikzpicture}[x=0.01cm,y=0.01cm]
+\node[anchor=south west, inner sep=0] at (0,0) {\includegraphics[angle=-90,width=9.67cm]{red_onx_apagada.png}};
+% Área visible del panel en la imagen girada: (101,64)-(867,575), equivale a 480x320 px
+\begin{scope}[shift={(101,575)}, x=0.015958cm, y=-0.015969cm]
+  \fill[pantalla] (0,0) rectangle (480,320);
+  \clip (0,0) rectangle (480,320);
+  \begin{scope}[every node/.style={inner sep=0}]
+    \node[anchor=north, font=\fuenteveinte, text=oscuro] at (240,10) {L.E.V.I. - Configurar Sistema};
+    \node[anchor=base east, font=\fuentedieciseis, text=oscuro] at (155,76.5) {Alumno:};
+    \fill[campo, rounded corners=0.06cm] (165,45) rectangle (465,97);
+    \node[anchor=base west, font=\fuentedieciocho, text=placeholder] at (179,75.5) {Ej: Juan Perez};
+    \node[anchor=base east, font=\fuentedieciseis, text=oscuro] at (155,136.5) {Clave Profesor:};
+    \fill[campo, rounded corners=0.06cm] (165,105) rectangle (465,157);
+    \node[anchor=base west, font=\fuentedieciocho, text=placeholder] at (179,135.5) {Clave Profesor};
+    \node[font=\fontsize{7.3}{8}\selectfont, text=icono] at (444,131) {\faEyeSlash};
+    \node[anchor=base east, font=\fuentedieciseis, text=oscuro] at (155,196.5) {Clave Tutor:};
+    \fill[campo, rounded corners=0.06cm] (165,165) rectangle (465,217);
+    \node[anchor=base west, font=\fuentedieciocho, text=placeholder] at (179,195.5) {Clave Tutor};
+    \node[font=\fontsize{7.3}{8}\selectfont, text=icono] at (444,191) {\faEyeSlash};
+    \fill[boton, rounded corners=0.06cm] (140,255) rectangle (340,300);
+    \node[font=\fuentedieciocho, text=textoboton] at (240,277.5) {Guardar};
+  \end{scope}
+\end{scope}
+\end{tikzpicture}
+\end{document}
